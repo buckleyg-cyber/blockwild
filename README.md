@@ -1,1 +1,24 @@
-# blockwild
+# Blockwild
+
+A 3D block world adventure for the browser that sneaks in spelling and reading. Made for tablets.
+
+There is nothing to install or build. The files are served as they are, for example with GitHub Pages (Settings, Pages, Deploy from a branch, `main`, `/ (root)`).
+
+## Playing together
+
+1. Everyone opens the same web address on their own device.
+2. One player taps **Play together**, then **Open my world**. They get a code such as `frog moon 47`.
+3. The others tap **Play together**, then **Join with a code**.
+4. The first player taps **Yes, let them in**. Each device is only asked about once.
+
+Up to six can play. The world belongs to the player who opened it and is saved on their device, so they need to keep the game open. Everyone keeps their own words, gems, level and jobs.
+
+## Privacy
+
+- No accounts, no typed chat and no names. Players are shown as colours and can only send ready-made phrases.
+- Progress is stored on each device only.
+- Devices connect to each other using [PeerJS](https://peerjs.com). Its free public service introduces them to each other, and relays the game if they cannot connect directly. It sees the world code and the devices' internet addresses.
+
+## Files
+
+`game.js` is the game, `words.js` holds the words, notes and conversations, and `index.html` holds the page and its styles. `lib` and `fonts` hold three.js, PeerJS, Andika and Pixelify Sans with their licences.
