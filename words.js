@@ -458,3 +458,18 @@ const QUESTS = [
     steps: [{ t: 'find', thing: 'egg', n: 5, d: 'Find the dinosaur eggs' }, { t: 'open', look: 'door', at: [-90, -80], word: 'volcano', clue: 'Smoke came out of the top of the _.', d: 'Open the volcano door' }, { t: 'beat', foe: 'giant', n: 1, d: 'Beat the lava giant' }],
     end: 'He is going back to sleep. Listen to him snore! The eggs are safe, and here is the purple crystal.' },
 ];
+
+// The spaceship: he gets it from a quest, not from the yellow table
+MAKES.push({ id: 'spaceship', word: 'spaceship', clue: 'Put space and ship together to make _.', cost: [0, 0, 0], what: 'Fly into space', quest: true });
+LANDS.push({ name: 'Space', crystal: '#241a45' });
+QUESTS.push(
+  { id: 'space1', isle: 0, land: 8, who: 'Zed', name: 'Zed builds a spaceship', gem: 10, gives: 'spaceship', intro: 'Guess what? I am building a real spaceship! But I sneezed, and all the bolts flew off. Will you help me? You can be the pilot!',
+    steps: [{ t: 'find', thing: 'bolt', n: 5, d: 'Find the bolts' }, { t: 'bring', who: 'Zed', k: 'stone', n: 10, d: 'Bring Zed 10 stone', text: 'Now it will not fall to bits! Next I need 10 stone to make the walls strong.' }, { t: 'open', look: 'ship', word: 'spaceship', clue: 'Put space and ship together to make _.', d: 'Turn on the computer' }],
+    end: 'It works! The spaceship is yours, pilot. Climb in and hold "Up". Then come back to me. I have a job for you in space!' },
+  { id: 'space2', isle: 0, land: 8, who: 'Zed', name: 'Look down from space', needs: 'space1', gem: 40, intro: 'Are you ready, pilot? I want to know what our world looks like from space. Fly up high and look down. Then tell me all about it!',
+    steps: [{ t: 'space', d: 'Fly up into space', read: 'Get in your spaceship. Hold "Up" until the sky goes black and the stars come out.' },
+      { t: 'over', isle: 6, d: 'Find the pink land', read: 'Look down! One land is as pink as a strawberry sweet. Can you see it? Fly over the top of it.' },
+      { t: 'over', isle: 7, d: 'Find the land of fire', read: 'Now look for a dark land. It has a volcano and hot orange lava. Fly over the top of it.' },
+      { t: 'find', thing: 'star', n: 6, space: true, d: 'Catch the space stars', read: 'Some stars are floating near you. Fly into them to catch them all!' },
+      { t: 'talk', who: 'Zed', d: 'Land and talk to Zed', text: 'You are back! From space, our world looks like a big blue ball. It is blue because there is so much sea. The lands look like tiny crumbs!', ask: 'Why does the world look blue from space?', a: 'There is a lot of sea', b: ['It is very cold', 'Zed painted it'] }],
+    end: 'You are the best pilot in Blockwild! I have made your engine better. Now it has rainbow fire!' });
