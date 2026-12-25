@@ -238,7 +238,7 @@ const MAKES = [
   { id: 'cannon', word: 'cannon', clue: 'Fire the _ with a big bang!', cost: [6, 14, 5], what: 'Your shots hit two Grumbles' },
   { id: 'balloon', word: 'balloon', clue: 'Fly up high in the hot air _.', cost: [16, 0, 10], what: 'Opens Desert Island' },
   { id: 'horse', word: 'horse', clue: 'I can ride fast on my _.', cost: [12, 0, 14], what: 'Ride it to go much faster' },
-  { id: 'robot', word: 'robot', clue: 'Beep beep! The metal _ can help us.', cost: [0, 24, 12], what: 'Zaps Grumbles by itself' },
+  { id: 'robot', word: 'robot', clue: 'Beep beep! The metal _ can help us.', cost: [0, 24, 12], what: 'Builds, collects and zaps Grumbles' },
   { id: 'castle', word: 'castle', clue: 'We will live in a big stone _.', cost: [20, 40, 15], what: 'Two more hearts at night' },
   { id: 'rocket', word: 'rocket', clue: 'The _ zooms up into the sky.', cost: [20, 30, 20], what: 'Opens Moon Island' },
   { id: 'dragon', word: 'dragon', clue: 'My pet _ can breathe fire.', cost: [0, 0, 40], what: 'Fly on its back and breathe fire' },
@@ -263,7 +263,7 @@ const HEROES = [
   { word: 'explorer', cost: 0 }, { word: 'racer', cost: 0 }, { word: 'gardener', cost: 0 }, { word: 'footballer', cost: 0 },
   { word: 'ninja', cost: 8, clue: 'The _ moves without a sound.' }, { word: 'pirate', cost: 10, clue: 'The _ has a parrot and a ship.' },
   { word: 'knight', cost: 12, clue: 'The _ wears shiny armour.' }, { word: 'wizard', cost: 15, clue: 'The _ waved his wand.' },
-  { word: 'astronaut', cost: 20, clue: 'An _ flies into space.' }, { word: 'dinosaur', cost: 25, clue: 'The _ had huge teeth and a long tail.' },
+  { word: 'astronaut', cost: 20, clue: 'An _ flies into space.' }, { word: 'spaceman', cost: 22, clue: 'The _ bounced along on the moon.' }, { word: 'dinosaur', cost: 25, clue: 'The _ had huge teeth and a long tail.' },
   { word: 'skeleton', cost: 30, clue: 'The _ rattled its bones.' }, { word: 'superhero', cost: 40, clue: 'The _ wears a cape and saves the day.' },
 ];
 const LEVELS = [
@@ -355,3 +355,14 @@ const KITS = [
   { word: 'ship', clue: 'The pirate sailed away on his _.', cost: [30, 6, 0] },
   { word: 'fort', clue: 'The soldiers kept safe inside the _.', cost: [10, 30, 0] },
 ];
+
+// What the robot understands. The first word in each list is the one it uses itself, the others mean the same
+const ORDERS = {
+  verb: { build: ['make', 'create', 'construct'], collect: ['get', 'find', 'fetch', 'gather', 'bring', 'chop', 'mine', 'dig'], follow: ['come'], home: [], stop: ['wait'] },
+  size: { small: ['little', 'tiny', 'short'], big: ['large', 'tall', 'long', 'wide', 'high'], giant: ['huge', 'enormous', 'massive', 'gigantic'] },
+  colour: { wood: ['wooden'], stone: ['grey', 'rock'], red: [], orange: [], yellow: [], green: [], blue: [], purple: [], pink: [], white: [], black: [], brown: [], glass: [], brick: [], ice: [], gold: ['golden'], sand: [] },
+  thing: { wall: ['walls'], tower: ['towers'], house: ['home', 'hut', 'houses'], bridge: ['bridges'], stairs: ['steps', 'stair'], pyramid: ['pyramids'], castle: ['castles', 'fort'], heart: ['hearts'] },
+  much: { some: ['few'], 'lots of': ['lots', 'loads', 'more', 'many'] },
+  load: { wood: ['trees', 'logs', 'tree'], stone: ['stones', 'rocks', 'rock'], gems: ['gem', 'diamonds', 'diamond', 'jewels'] },
+  skip: ['a', 'an', 'the', 'me', 'us', 'to', 'of', 'please', 'robot', 'and', 'go', 'my', 'for', 'now', 'here', 'with', 'out', 'made', 'some', 'can', 'you', 'i', 'want', 'in', 'on', 'it', 'colour', 'block', 'blocks', 'hello'],
+};
