@@ -366,3 +366,95 @@ const ORDERS = {
   load: { wood: ['trees', 'logs', 'tree'], stone: ['stones', 'rocks', 'rock'], gems: ['gem', 'diamonds', 'diamond', 'jewels'] },
   skip: ['a', 'an', 'the', 'me', 'us', 'to', 'of', 'please', 'robot', 'and', 'go', 'my', 'for', 'now', 'here', 'with', 'out', 'made', 'some', 'can', 'you', 'i', 'want', 'in', 'on', 'it', 'colour', 'block', 'blocks', 'hello'],
 };
+
+// The lands, in order. crystal: the colour of the crystal hidden there
+const LANDS = [
+  { name: 'Home', crystal: '#e23d4b' }, { name: 'Snow Island', crystal: '#7fd4ff' }, { name: 'Desert Island', crystal: '#ff8a1f' }, { name: 'Moon Island', crystal: '#c9f56a' },
+  { name: 'Jungle Island', crystal: '#2fb457' }, { name: 'Pirate Island', crystal: '#ffd23f' }, { name: 'Candy Land', crystal: '#ff6fc0' }, { name: 'Lava Land', crystal: '#9a4fd8' },
+];
+MAKES.push(
+  { id: 'plane', word: 'plane', clue: 'The _ has two wings.', cost: [14, 10, 8], what: 'Opens Jungle Island' },
+  { id: 'ship', word: 'ship', clue: 'The _ sails over the sea.', cost: [26, 6, 10], what: 'Opens Pirate Island' },
+  { id: 'train', word: 'train', clue: 'The _ goes choo choo!', cost: [16, 20, 14], what: 'Opens Candy Land' },
+  { id: 'carpet', word: 'carpet', clue: 'We flew away on a magic _.', cost: [12, 0, 18], what: 'Opens Lava Land' });
+ANIMALS.push(
+  { word: 'monkey', clue: 'The _ swings from tree to tree.', isle: 4, many: 5, say: 900, fact: 'Monkeys comb each other to say "I like you".' },
+  { word: 'parrot', clue: 'The _ can copy what you say.', isle: 4, many: 4, say: 1200, fact: 'Some parrots can learn more than a hundred words.' },
+  { word: 'tiger', clue: 'A _ is a big cat with stripes.', isle: 4, many: 2, say: 130, fact: 'No two tigers have the same stripes.' },
+  { word: 'crab', clue: 'The _ walks sideways on the sand.', isle: 5, many: 6, say: 1000, fact: 'Crabs wave their claws to talk to each other.' },
+  { word: 'turtle', clue: 'A _ has a hard shell on its back.', isle: 5, many: 3, say: 200, fact: 'A sea turtle goes back to the beach where it was born to lay its eggs.' },
+  { word: 'unicorn', clue: 'A _ has one horn on its head.', isle: 6, many: 3, say: 600, fact: 'Unicorns are made up, but they are the national animal of Scotland!' },
+  { word: 'mouse', clue: 'The _ nibbled the cheese.', isle: 6, many: 5, say: 1500, fact: 'A mouse can fit through a hole as small as a pen top.' },
+  { word: 'dinosaur', clue: 'A _ lived a very long time ago.', isle: 7, many: 3, say: 90, fact: 'Birds are the living family of the dinosaurs.' },
+  { word: 'beetle', clue: 'The shiny _ has six legs.', isle: 7, many: 5, say: 1100, fact: 'There are more kinds of beetle than any other animal.' });
+FOES.push(
+  { word: 'snake', clue: 'The _ hissed and slid in the grass.', isle: [4], hp: 6, sp: 2.6, gem: 3, c: '#3faa3c', size: 1 },
+  { word: 'bandit', clue: 'The _ stole the gold and ran away.', isle: [5], hp: 7, sp: 2.4, gem: 3, c: '#7a2f3f', size: 1.05 },
+  { word: 'jelly', clue: 'The pink _ wobbles on the plate.', isle: [6], hp: 7, sp: 2, gem: 3, c: '#ff6fc0', size: 1.15 },
+  { word: 'flame', clue: 'The _ is hot and bright.', isle: [7], hp: 8, sp: 2.8, gem: 4, c: '#ff7a2f', size: 1 },
+  { word: 'gorilla', clue: 'The _ beats its big chest.', isle: [4], hp: 24, sp: 2, gem: 10, c: '#4a4a5c', size: 1.9, big: true },
+  { word: 'octopus', clue: 'An _ has eight long arms.', isle: [5], hp: 26, sp: 1.8, gem: 10, c: '#a55be0', size: 1.8, big: true },
+  { word: 'witch', clue: 'The _ has a pointy hat and a black cat.', isle: [6], hp: 24, sp: 2.2, gem: 10, c: '#6a2f9a', size: 1.6, big: true },
+  { word: 'giant', clue: 'The _ is as tall as a house.', isle: [7], hp: 32, sp: 1.7, gem: 14, c: '#5a4a4a', size: 2.3, big: true });
+SIGNS.push('Why did the banana go to the doctor? It was not peeling well!', "What is a pirate's favourite letter? You may think it is R, but it is the C!", 'What is brown and sticky? A stick!', 'What do you call a sleeping dinosaur? A dino-snore!');
+PEOPLE.push(
+  { who: 'Professor Fig', at: [79, -76], isle: 4, roam: 20, plays: 'word', look: 'explorer', lines: ['I came here to count the monkeys. They will not stand still!', 'Did you hear a drum? Or was that my tummy?', 'The old temple has been shut for a thousand years.'] },
+  { who: 'Kiki', at: [88, -84], isle: 4, roam: 30, plays: 'hide', look: 'gardener', lines: ['I live in a tree house. The lift is a rope!', 'A parrot copied me all day. It was so rude. It was so rude.', 'Watch out for snakes in the long grass.'] },
+  { who: 'Captain Kipper', at: [79, 88], isle: 5, roam: 20, plays: 'trade', look: 'pirate', lines: ['My ship hit a rock. The rock is fine.', 'I have a map, but I had it upside down for a year.', 'Never play cards with a crab. He will pinch them all.'] },
+  { who: 'Polly Jones', at: [88, 80], isle: 5, roam: 30, plays: 'race', look: 'racer', lines: ['I can swim faster than a fish. A slow fish.', 'There is something with lots of arms in the bay...', 'I found a shell. If you listen, you can hear the sea!'] },
+  { who: 'Baker Bonbon', at: [-85, 88], isle: 6, roam: 20, plays: 'trade', look: 'superhero', lines: ['Please do not lick the trees. Well, just one lick.', 'It rained jam last week. I needed a lot of toast.', 'My house is made of cake. I ate the back door.'] },
+  { who: 'Princess Fizz', at: [-76, 80], isle: 6, roam: 30, plays: 'word', look: 'wizard', lines: ['My bath is full of lemonade. It tickles!', 'The witch turned my shoes into sprouts. Yuck!', 'I ride a unicorn to school.'] },
+  { who: 'Doctor Dig', at: [-85, -76], isle: 7, roam: 20, plays: 'word', look: 'footballer', lines: ['I dig up old bones. They are much older than Granny Oak.', 'Do not step on the lava. It will make you hop!', 'I found a dinosaur tooth as big as my foot.'] },
+  { who: 'Ember', at: [-76, -84], isle: 7, roam: 30, plays: 'race', look: 'ninja', lines: ['I toast my marshmallows on the volcano.', 'It is never cold here. I sold my coat.', 'The ground is shaking. The giant must be awake!'] });
+/* Quests. Each has a person who gives it, a story, some steps and an ending. needs: the quest that has to come first. crystal: this one ends with the crystal
+   steps: find things, beat monsters, pick a chest, open something by spelling, talk to someone, bring materials, build blocks, find an animal */
+const QUESTS = [
+  { id: 'home1', isle: 0, who: 'Queen Ivy', name: 'The broken crystal', gem: 6, intro: 'The Rainbow Crystal kept us safe. Last night it broke into eight bits, and they flew away to eight lands! Some stars fell down too. Will you help me?',
+    steps: [{ t: 'find', thing: 'star', n: 4, d: 'Find the fallen stars' }, { t: 'talk', who: 'Wink', d: 'Talk to Wink the wizard', text: 'I know about the crystal! There is one bit in each land. The people there will give it to you, but only if you are kind and help them.', ask: 'How can you get the bits of crystal?', a: 'By helping people', b: ['By buying them', 'By digging a hole'] }],
+    end: 'So that is how we can fix it! You are very brave. Granny Oak saw something red shining in her garden. Go and see her next.' },
+  { id: 'home2', isle: 0, who: 'Granny Oak', name: 'Granny Oak\'s soup', needs: 'home1', gem: 10, crystal: true, intro: 'Hello, dear. I will tell you about the red crystal, but first I must make my soup. I need mushrooms, and wood for the fire. Can you help?',
+    steps: [{ t: 'find', thing: 'mushroom', n: 5, d: 'Find mushrooms' }, { t: 'bring', who: 'Granny Oak', k: 'wood', n: 8, d: 'Bring Granny Oak 8 wood', text: 'Lovely mushrooms! Now I need 8 wood for my fire.' }, { t: 'pick', d: 'Open the right chest', read: 'I put the crystal in a chest. It is not in the blue chest. It is the same colour as a banana.', a: 'yellow', b: ['blue', 'green'] }],
+    end: 'Mmm, this soup is good. And you found the red crystal! Keep it safe. Now look for the other seven.' },
+  { id: 'snow1', isle: 1, who: 'Frost', name: 'The sad snowman', gem: 8, intro: 'My snowman is very sad. The wind blew his carrot noses away. He had three, one for each day of the weekend and a spare!',
+    steps: [{ t: 'find', thing: 'carrot', n: 3, d: 'Find the carrot noses' }, { t: 'build', n: 8, d: 'Build a wall to stop the wind', read: 'The wind will blow them away again! Build a wall here on Snow Island. Use 8 blocks or more.' }],
+    end: 'Now he is warm, and he has a nose. Look, he is smiling! Penny needs help too.' },
+  { id: 'snow2', isle: 1, who: 'Penny', name: 'The ice cave', needs: 'snow1', gem: 14, crystal: true, intro: 'I saw a blue light in the ice cave. I think it is the crystal! But a yeti stands in front of it, and the door is frozen shut.',
+    steps: [{ t: 'beat', foe: 'yeti', n: 1, d: 'Beat a yeti' }, { t: 'open', look: 'ice', word: 'frozen', clue: 'The door was _ shut with ice.', d: 'Open the frozen door' }],
+    end: 'You did it! The yeti ran home to his mum, and we have the blue crystal. Brrr... I mean hooray!' },
+  { id: 'sand1', isle: 2, who: 'Sandy', name: 'The torn map', gem: 10, intro: 'After ten years I found a treasure map! Then a camel sneezed, and now my map is in four bits. Can you find them?',
+    steps: [{ t: 'find', thing: 'map', n: 4, d: 'Find the bits of map' }, { t: 'pick', d: 'Open the right chest', read: 'The map says: the treasure is not in the red chest. The white chest is full of sand. Open the other one.', a: 'purple', b: ['red', 'white'] }],
+    end: 'Gold! Well, one gold button. It is still the best day of my life. Bones was looking for you.' },
+  { id: 'sand2', isle: 2, who: 'Bones', name: 'Bones has lost his bones', needs: 'sand1', gem: 16, crystal: true, intro: 'This is silly, but I have lost some of my bones. I think the mummies took them to make a drum. I will give you a crystal if you help me.',
+    steps: [{ t: 'beat', foe: 'mummy', n: 2, d: 'Beat the mummies' }, { t: 'find', thing: 'bone', n: 5, d: 'Find the bones' }],
+    end: 'Thank you! I can dance again. Here is the orange crystal. I was using it as a hat.' },
+  { id: 'moon1', isle: 3, who: 'Luna', name: 'Fix the spaceship', gem: 12, intro: 'My spaceship will not start. I hit it with a spoon and lots of bolts fell out. Can you find them? Take big jumps!',
+    steps: [{ t: 'find', thing: 'bolt', n: 5, d: 'Find the bolts' }, { t: 'open', look: 'ship', word: 'engine', clue: 'The _ makes the spaceship go.', d: 'Start the spaceship' }],
+    end: 'Listen to that! It purrs like a cat. Bleep says he can see something shining.' },
+  { id: 'moon2', isle: 3, who: 'Bleep', name: 'Ghosts in space', needs: 'moon1', gem: 18, crystal: true, intro: 'Bleep! Three ghosts have hidden the green crystal. They say "boo" all night, so I cannot charge my battery.',
+    steps: [{ t: 'beat', foe: 'ghost', n: 3, d: 'Beat the ghosts' }, { t: 'pick', d: 'Open the right chest', read: 'The ghosts left a note. It says: "We did not use the white chest, because white is our colour. We did not use the red one. It is too bright."', a: 'blue', b: ['white', 'red'] }],
+    end: 'Bloop! Peace and quiet. The green crystal is yours. My battery is so happy.' },
+  { id: 'jungle1', isle: 4, who: 'Professor Fig', name: 'Monkey business', gem: 14, intro: 'A cheeky monkey took my lunch! He dropped my bananas all over the jungle. Please find them. Then go and make friends with him.',
+    steps: [{ t: 'find', thing: 'banana', n: 6, d: 'Find the bananas' }, { t: 'animal', word: 'monkey', d: 'Meet a monkey' }],
+    end: 'He says sorry! I think he only wanted a friend. We will share the bananas. Go and see Kiki. She knows about the temple.' },
+  { id: 'jungle2', isle: 4, who: 'Kiki', name: 'The secret temple', needs: 'jungle1', gem: 22, crystal: true, intro: 'The old temple has a crystal inside. The door will open if you spell the magic word. But a huge gorilla sleeps there. Shh!',
+    steps: [{ t: 'open', look: 'door', at: [74, -84], word: 'temple', clue: 'The old _ is hidden in the jungle.', d: 'Open the temple door' }, { t: 'beat', foe: 'gorilla', n: 1, d: 'Beat the giant gorilla' }],
+    end: 'Wow! The gorilla was only guarding it. He says you are strong enough to have the crystal now.' },
+  { id: 'pirate1', isle: 5, who: 'Captain Kipper', name: 'The pirate gold', gem: 14, intro: 'Arrr! There was a hole in my pocket, and all my gold fell out. If ye find it, I will tell ye a secret.',
+    steps: [{ t: 'find', thing: 'coin', n: 7, d: 'Find the gold coins' }, { t: 'talk', who: 'Polly Jones', d: 'Talk to Polly Jones', text: 'So he told you to ask me! Here is the secret. Every night an octopus comes out of the bay. It loves shiny things, so it took the yellow crystal.', ask: 'Why did the octopus take the crystal?', a: 'It is shiny', b: ['It was hungry', 'It was lost'] }],
+    end: 'So ye know the secret now. Polly has a plan to get the crystal back. Go and ask her!' },
+  { id: 'pirate2', isle: 5, who: 'Polly Jones', name: 'Eight long arms', needs: 'pirate1', gem: 24, crystal: true, intro: 'Here is my plan. We build a lookout tower. When the octopus comes to look at it, you jump out and beat it. Are you ready?',
+    steps: [{ t: 'build', n: 12, d: 'Build a lookout tower', read: 'Build a tall tower here on Pirate Island. Use 12 blocks or more. Your robot can help!' }, { t: 'beat', foe: 'octopus', n: 1, d: 'Beat the octopus' }],
+    end: 'Eight arms, and you beat them all! The yellow crystal is yours. The octopus will get a shiny spoon.' },
+  { id: 'candy1', isle: 6, who: 'Baker Bonbon', name: 'The giant cake', gem: 14, intro: 'It is the princess\'s birthday! I must bake a giant cake, but the jellies ran off with my sweets. I need wood for my oven too.',
+    steps: [{ t: 'find', thing: 'sweet', n: 6, d: 'Find the sweets' }, { t: 'beat', foe: 'jelly', n: 2, d: 'Beat the jellies' }, { t: 'bring', who: 'Baker Bonbon', k: 'wood', n: 10, d: 'Bring the baker 10 wood', text: 'You got the sweets! Now I need 10 wood to make my oven hot.' }],
+    end: 'Look at that cake! It is taller than me. Go and wish Princess Fizz a happy birthday.' },
+  { id: 'candy2', isle: 6, who: 'Princess Fizz', name: 'The witch\'s spell', needs: 'candy1', gem: 26, crystal: true, intro: 'Thank you for my cake! But a witch came to my party. She took the pink crystal, and she turned the cake into a sprout!',
+    steps: [{ t: 'pick', d: 'Open the right chest', read: 'The witch hid her magic hat in a chest. She does not like green, and she never uses orange. Find her hat to make her come out.', a: 'purple', b: ['green', 'orange'] }, { t: 'beat', foe: 'witch', n: 1, d: 'Beat the witch' }],
+    end: 'The spell is broken and my cake is back! Have a big slice, and the pink crystal too.' },
+  { id: 'lava1', isle: 7, who: 'Doctor Dig', name: 'Dinosaur bones', gem: 16, intro: 'I am looking for very old bones. They are called fossils. Some are close to the lava, so be careful. It is hot, hot, hot!',
+    steps: [{ t: 'find', thing: 'bone', n: 6, d: 'Find the fossils' }, { t: 'animal', word: 'dinosaur', d: 'Meet a dinosaur' }],
+    end: 'A real, live dinosaur! All my books are wrong. Ember is looking for some eggs. Can you help her?' },
+  { id: 'lava2', isle: 7, who: 'Ember', name: 'The sleeping giant', needs: 'lava1', gem: 30, crystal: true, intro: 'The giant in the volcano woke up in a bad mood. He stamped so hard that the dinosaur eggs rolled away! Get the eggs first. Then we must stop him.',
+    steps: [{ t: 'find', thing: 'egg', n: 5, d: 'Find the dinosaur eggs' }, { t: 'open', look: 'door', at: [-90, -80], word: 'volcano', clue: 'Smoke came out of the top of the _.', d: 'Open the volcano door' }, { t: 'beat', foe: 'giant', n: 1, d: 'Beat the lava giant' }],
+    end: 'He is going back to sleep. Listen to him snore! The eggs are safe, and here is the purple crystal.' },
+];
