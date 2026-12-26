@@ -1,6 +1,6 @@
 # Blockwild
 
-A 3D block world adventure for the browser that sneaks in spelling and reading. Made for tablets.
+A 3D block world adventure for the browser that sneaks in spelling, reading, maths, telling the time, science, maps and simple coding. Made for tablets.
 
 There is nothing to install or build. The files are served as they are, for example with GitHub Pages (Settings, Pages, Deploy from a branch, `main`, `/ (root)`).
 
@@ -21,4 +21,4 @@ Up to six can play. The world belongs to the player who opened it and is saved o
 
 ## Files
 
-`game.js` is the game, `words.js` holds the words, notes and conversations, and `index.html` holds the page and its styles. `lib` and `fonts` hold three.js, PeerJS, Andika and Pixelify Sans with their licences.
+`game.js` is the game, `words.js` holds the words, notes, conversations and puzzle facts, and `index.html` holds the page and its styles. `lib` and `fonts` hold three.js, PeerJS, Andika and Pixelify Sans with their licences.

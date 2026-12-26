@@ -473,3 +473,45 @@ QUESTS.push(
       { t: 'find', thing: 'star', n: 6, space: true, d: 'Catch the space stars', read: 'Some stars are floating near you. Fly into them to catch them all!' },
       { t: 'talk', who: 'Zed', d: 'Land and talk to Zed', text: 'You are back! From space, our world looks like a big blue ball. It is blue because there is so much sea. The lands look like tiny crumbs!', ask: 'Why does the world look blue from space?', a: 'There is a lot of sea', b: ['It is very cold', 'Zed painted it'] }],
     end: 'You are the best pilot in Blockwild! I have made your engine better. Now it has rainbow fire!' });
+
+// Things for the puzzles. An item is 'picture name'. The picture can be left out.
+const SORTS = [
+  { s: 'science', q: 'Which things are alive?', a: 'Alive', b: 'Not alive', A: ['🌳 tree', '🐝 bee', '🐟 fish', '🌻 flower', '🐈 cat', '🐌 snail'], B: ['🚗 car', '⚽ ball', '📕 book', '🔑 key', '🧸 teddy', '🥄 spoon'], f: 'Living things grow, eat and have babies.' },
+  { s: 'science', q: 'What do they eat?', a: 'Eats plants', b: 'Eats meat', A: ['🐄 cow', '🐇 rabbit', '🐘 elephant', '🐑 sheep', '🐎 horse'], B: ['🦁 lion', '🦈 shark', '🐊 crocodile', '🦅 eagle', '🐺 wolf'], f: 'Meat eaters have sharp teeth or claws.' },
+  { s: 'science', q: 'Will it float or sink?', a: 'Floats', b: 'Sinks', A: ['⛵ boat', '🍃 leaf', '🦆 duck', '🏐 beach ball', 'wood'], B: ['🔑 key', '⚓ anchor', 'stone', '🔨 hammer', '🥄 metal spoon'], f: 'Things full of air float well.' },
+  { s: 'science', q: 'Who is awake at night?', a: 'Awake at night', b: 'Asleep at night', A: ['🦉 owl', '🦇 bat', '🦊 fox', '🦔 hedgehog', 'moth'], B: ['🐓 hen', '🐝 bee', '🦋 butterfly', '🐿️ squirrel', '🐄 cow'], f: 'Animals that wake up at night are called nocturnal.' },
+  { s: 'science', q: 'Which things make their own light?', a: 'Makes light', b: 'Makes no light', A: ['☀️ sun', '🔥 fire', '🔦 torch', '🕯️ candle', '⭐ star'], B: ['🌙 moon', '🥄 spoon', '📕 book', 'mirror', '👟 shoe'], f: 'The moon makes no light. The sun shines on it!', l: 1 },
+  { s: 'science', q: 'What will stick to a magnet?', a: 'Sticks', b: 'Does not stick', A: ['📎 paper clip', 'iron nail', 'steel tin', 'iron gate'], B: ['🧦 sock', 'glass', '📕 book', '🍎 apple', 'wood'], f: 'Magnets pull iron and steel.', l: 1 },
+  { s: 'science', q: 'Where do they live?', a: 'Hot places', b: 'Cold places', A: ['🐪 camel', '🦂 scorpion', '🦁 lion', '🐒 monkey'], B: ['🐧 penguin', 'polar bear', 'snowy owl', 'walrus'], f: 'Thick fur or fat keeps animals warm in the snow.' },
+  { s: 'maths', q: 'Is the shape flat or solid?', a: 'Flat shape', b: 'Solid shape', A: ['circle', 'square', 'triangle', 'hexagon', 'rectangle'], B: ['cube', 'ball', 'cone', 'pyramid', 'cylinder'], f: 'You can pick up a solid shape and hold it.' },
+  { s: 'places', q: 'Is it a country or a city?', a: 'Country', b: 'City', A: ['England', 'France', 'Wales', 'Spain', 'India'], B: ['London', 'Paris', 'Cardiff', 'Rome', 'Edinburgh'], f: 'A country has lots of cities in it.', l: 1 },
+];
+const SEQS = [
+  { s: 'science', q: 'How does a butterfly grow?', o: ['🥚 egg', '🐛 caterpillar', 'chrysalis', '🦋 butterfly'] },
+  { s: 'science', q: 'How does a frog grow?', o: ['frogspawn', 'tadpole', 'froglet', '🐸 frog'] },
+  { s: 'science', q: 'How does a plant grow?', o: ['seed', '🌱 shoot', '🌿 plant', '🌻 flower'] },
+  { s: 'science', q: 'Who eats who? Start with the plant.', o: ['🌿 grass', '🐇 rabbit', '🦊 fox'] },
+  { s: 'science', q: 'Put them in order. Start with the smallest.', o: ['🐜 ant', '🐁 mouse', '🐈 cat', '🐎 horse', '🐋 whale'] },
+  { s: 'science', q: 'Start with the planet nearest the sun.', o: ['Mercury', 'Venus', '🌍 Earth', 'Mars', 'Jupiter'], l: 2 },
+  { s: 'time', q: 'Put the days in order.', o: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'] },
+  { s: 'time', q: 'Put the months in order.', o: ['January', 'February', 'March', 'April', 'May'], l: 1 },
+  { s: 'time', q: 'Put the seasons in order. Start with spring.', o: ['🌸 spring', '☀️ summer', '🍂 autumn', '❄️ winter'] },
+  { s: 'time', q: 'Which came first? Start long ago.', o: ['🏰 castles', '🚂 steam trains', '🚗 cars', '🚀 space rockets'], l: 1 },
+  { s: 'time', q: 'Start with the shortest time.', o: ['second', 'minute', 'hour', 'day', 'week'], l: 1 },
+];
+const MATCHES = [
+  { s: 'places', q: 'Match each country to its capital city.', p: [['England', 'London'], ['Scotland', 'Edinburgh'], ['Wales', 'Cardiff'], ['Northern Ireland', 'Belfast'], ['France', 'Paris']] },
+  { s: 'places', q: 'Where in the world do they live?', p: [['🐨 koala', 'Australia'], ['🐧 penguin', 'Antarctica'], ['🐼 panda', 'China'], ['🦁 lion', 'Africa']] },
+  { s: 'science', q: 'Match each animal to its baby.', p: [['🐕 dog', 'puppy'], ['🐄 cow', 'calf'], ['🐑 sheep', 'lamb'], ['🐎 horse', 'foal'], ['🐸 frog', 'tadpole'], ['🦆 duck', 'duckling']] },
+  { s: 'science', q: 'What is it made of?', p: [['window', 'glass'], ['jumper', 'wool'], ['nail', 'metal'], ['newspaper', 'paper'], ['tree trunk', 'wood']] },
+  { s: 'science', q: 'What do we use to do it?', p: [['see', '👁️ eyes'], ['hear', '👂 ears'], ['smell', '👃 nose'], ['taste', '👅 tongue']] },
+  { s: 'science', q: 'Where do they live?', p: [['🐝 bee', 'hive'], ['🐦 bird', 'nest'], ['🕷️ spider', 'web'], ['🐇 rabbit', 'burrow']] },
+  { s: 'maths', q: 'How many sides does it have?', p: [['triangle', '3'], ['square', '4'], ['pentagon', '5'], ['hexagon', '6'], ['octagon', '8']] },
+];
+const TRUES = [['A spider has eight legs.', 1], ['An insect has six legs.', 1], ['The sun is a star.', 1], ['Plants need light to grow.', 1], ['Ice is frozen water.', 1], ['Bats are birds.', 0], ['Whales are fish.', 0], ['The moon is bigger than the Earth.', 0], ['Penguins can fly.', 0], ['There are seven days in a week.', 1], ['There are 60 minutes in an hour.', 1], ['There are ten months in a year.', 0], ['London is in England.', 1], ['A triangle has four sides.', 0], ['A cube has six faces.', 1], ['Snakes have legs.', 0], ['Your heart pumps blood.', 1], ['Wood comes from trees.', 1], ['Glass is made from wool.', 0], ['The Earth goes round the sun.', 1]];
+const SUBJECTS = { maths: 'Maths', time: 'Time and order', science: 'Science', places: 'Maps and places', logic: 'Logic and coding' };
+const STONES = [
+  { name: 'Number Stone', c: '#3f73e0', k: ['hop', 'scale', 'rows', 'count'] }, { name: 'Clock Stone', c: '#58b8e8', k: ['clock', 'order', 'mirror', 'clock'] }, { name: 'Shop Stone', c: '#e0a020', k: ['coins', 'graph', 'share', 'coins'] },
+  { name: 'Robot Stone', c: '#8a63d8', k: ['code', 'pattern', 'code', 'order'] }, { name: 'Nature Stone', c: '#2fa050', k: ['sort', 'match', 'order', 'sort'] }, { name: 'Map Stone', c: '#c2742f', k: ['map', 'match', 'map', 'coins'] },
+  { name: 'Sharing Stone', c: '#e85fa8', k: ['share', 'fraction', 'rows', 'fraction'] }, { name: 'Power Stone', c: '#e0502f', k: ['pipes', 'code', 'scale', 'pipes'] },
+];
