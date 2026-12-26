@@ -515,3 +515,35 @@ const STONES = [
   { name: 'Robot Stone', c: '#8a63d8', k: ['code', 'pattern', 'code', 'order'] }, { name: 'Nature Stone', c: '#2fa050', k: ['sort', 'match', 'order', 'sort'] }, { name: 'Map Stone', c: '#c2742f', k: ['map', 'match', 'map', 'coins'] },
   { name: 'Sharing Stone', c: '#e85fa8', k: ['share', 'fraction', 'rows', 'fraction'] }, { name: 'Power Stone', c: '#e0502f', k: ['pipes', 'code', 'scale', 'pipes'] },
 ];
+
+// The gem shop. cat: gear, pet, hat, trail or fun. The clue is for spelling the word at the till.
+const SHOP = [
+  { word: 'jetpack', cat: 'gear', cost: 100, clue: 'She put on her _ and shot into the sky.', what: 'Hold Fly to zoom into the sky' },
+  { word: 'boots', cat: 'gear', cost: 40, clue: 'I jump in puddles in my _.', what: 'Run faster and jump higher' },
+  { word: 'magnet', cat: 'gear', cost: 50, clue: 'The _ pulled the nail towards it.', what: 'Pulls coins and gems to you' },
+  { word: 'shield', cat: 'gear', cost: 60, clue: 'The knight hid behind a _.', what: 'Blocks a hit, then needs a rest' },
+  { word: 'kitten', cat: 'pet', cost: 30, clue: 'The fluffy _ said meow.', what: 'Follows you everywhere' },
+  { word: 'parrot', cat: 'pet', cost: 45, clue: 'The green _ can talk.', what: 'Flies by your side' },
+  { word: 'monkey', cat: 'pet', cost: 60, clue: 'The _ ate a banana.', what: 'A cheeky friend' },
+  { word: 'panda', cat: 'pet', cost: 80, clue: 'The black and white _ ate bamboo.', what: 'A cuddly friend' },
+  { word: 'unicorn', cat: 'pet', cost: 120, clue: 'The _ has a magic horn.', what: 'A magic baby unicorn' },
+  { word: 'party', cat: 'hat', name: 'party hat', cost: 15, clue: 'We ate cake at the _.', what: 'Every day is a party' },
+  { word: 'horns', cat: 'hat', cost: 25, clue: 'The bull has two sharp _.', what: 'Look big and brave' },
+  { word: 'pumpkin', cat: 'hat', cost: 30, clue: 'We put a face on the orange _.', what: 'Spooky!' },
+  { word: 'halo', cat: 'hat', cost: 35, clue: 'The angel has a gold _.', what: 'It glows' },
+  { word: 'crown', cat: 'hat', cost: 60, clue: 'The queen wears a gold _.', what: 'Rule the land' },
+  { word: 'sparks', cat: 'trail', cost: 20, clue: 'Hot _ flew up from the fire.', what: 'Fire at your feet' },
+  { word: 'bubbles', cat: 'trail', cost: 25, clue: 'I like to pop _ in the bath.', what: 'Float up behind you' },
+  { word: 'hearts', cat: 'trail', cost: 30, clue: 'She drew two red _ on the card.', what: 'Leave love behind you' },
+  { word: 'rainbow', cat: 'trail', cost: 50, clue: 'I saw a _ after the rain.', what: 'Paint the air' },
+  { word: 'fireworks', cat: 'fun', cost: 5, what: 'A big sky show' },
+  { word: 'fast', cat: 'fun', name: 'speed drink', cost: 8, what: 'Zoom for one minute' },
+  { word: 'giant', cat: 'fun', name: 'giant drink', cost: 10, what: 'Be huge for one minute' },
+];
+WEAPONS.push(
+  { word: 'boomerang', clue: 'I threw the _ and it came back.', cost: [0, 0, 45], hit: 3, far: 9, cool: .5, shot: '#ffb52e', multi: 3, what: 'Hits up to three monsters' },
+  { word: 'snowball', clue: 'I threw a cold _ at Dad.', cost: [0, 0, 60], hit: 3, far: 12, cool: .5, shot: '#dff4ff', fx: 'ice', what: 'Freezes monsters' },
+  { word: 'trident', clue: 'The sea king holds a _.', cost: [0, 0, 80], hit: 6, far: 3.4, cool: .5, push: 1.5, what: 'Very strong and long' },
+  { word: 'blaster', clue: 'The robot has a loud _.', cost: [0, 0, 120], hit: 5, far: 15, cool: .55, shot: '#ff5a1f', fx: 'boom', what: 'A blast that hits a whole group' },
+  { word: 'thunder', clue: 'After the lightning came the _.', cost: [0, 0, 160], hit: 7, far: 8, cool: .8, all: true, bolt: true, what: 'Lightning hits all of them' },
+);

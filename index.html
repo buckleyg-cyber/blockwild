@@ -125,11 +125,13 @@ button.mine{background:var(--leaf);outline:4px solid var(--ink)}
 @media(max-width:600px){.tile,.fix,.hole{font-size:18px;min-width:44px;min-height:48px;padding:3px 8px}.line.train .fix,.line.train .hole{min-width:46px;font-size:20px;padding:2px 4px}.line.steps .hole{min-width:86px}.robo_{flex-direction:column;gap:8px}.robo_ .grid{width:230px}.prog{min-height:56px}.mapp{flex-direction:column;gap:4px}.mapp .grid{width:100%}.rose{font-size:16px;line-height:1}.rose span{font-size:22px}.rose span b{font-size:16px}.nline+.row button{min-width:54px;font-size:20px;padding:4px 8px}.nline u{font-size:12px}.chart i{width:52px}.shop{flex-wrap:wrap}}
 @media(max-height:560px){.scale{height:150px}.pan{margin-top:38px}.chart i,.axis small{height:13px;line-height:13px}.wall i{aspect-ratio:1.7}.robo_ .grid{width:220px}.prog{min-height:52px}.mapp .grid{width:330px}.pipes{grid-template-columns:repeat(calc(var(--w) + 2),52px);grid-auto-rows:52px}.cake button{height:42px}.mirror{width:260px!important}}
 #up{top:10px}
+#side #bShop{background:#7fe0ee}#bShop.new{animation:glow_ 1s infinite alternate}@keyframes glow_{to{box-shadow:0 0 0 6px var(--sun)}}#shop h2{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap}.purse{display:inline-flex;gap:6px;align-items:center;background:var(--ink);color:#fff;border-radius:8px;padding:2px 14px;font-size:24px}.purse img{width:26px;height:26px}.tabs{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:12px}.tabs button{min-height:46px;font-size:18px;padding:4px 14px 8px;background:#fff}.tabs button[aria-pressed=true]{background:var(--sun);outline:4px solid var(--hot)}#shop .cards em{font-style:normal;font-size:16px;margin-top:3px}#shop .cards .far{color:#8a3a00}#shop .cards .save{background:#f1eefa}#shop .cards .have{background:#e8f7e0}#jobs button.goal{background:linear-gradient(90deg,#a8ecf5 var(--g),#fff var(--g))}
+@media(max-width:600px){.tabs button{font-size:15px;min-height:44px;padding:3px 8px 6px}}
 </style></head><body>
 <canvas id="c" aria-label="Block world. Move with the thumbstick, slide to look around."></canvas>
 <div id="hud" hidden>
   <div id="left"><div id="res"></div><div id="jobs"></div></div>
-  <div id="side"><button id="bMake">Make</button><button id="bBuild">Build</button><button id="bHero">Heroes</button><button id="bGear">Weapons</button><button id="bBook">Book</button><button id="bRobot" hidden>Robot</button><button id="bSound" class="plain">Sound on</button><button id="bLevel" class="plain">Level: Normal</button><button id="bTeam" hidden>Play together</button><button id="bParent" class="plain">Parents</button><button id="bFull" class="plain" hidden>Full screen</button></div>
+  <div id="side"><button id="bMake">Make</button><button id="bBuild">Build</button><button id="bHero">Heroes</button><button id="bGear">Weapons</button><button id="bShop">Shop</button><button id="bBook">Book</button><button id="bRobot" hidden>Robot</button><button id="bSound" class="plain">Sound on</button><button id="bLevel" class="plain">Level: Normal</button><button id="bTeam" hidden>Play together</button><button id="bParent" class="plain">Parents</button><button id="bFull" class="plain" hidden>Full screen</button></div>
 </div>
 <div id="hearts" hidden></div>
 <div id="pal" hidden></div>
@@ -143,6 +145,6 @@ button.mine{background:var(--leaf);outline:4px solid var(--ink)}
 <div id="title"><h1>Blockwild</h1><div><button id="play" class="go" disabled>Loading</button><button id="team0" hidden>Play together</button><button id="full" class="plain" hidden>Full screen</button><button id="how" class="plain" hidden>Show me how</button></div></div>
 <script src="lib/three.min.js"></script>
 <script src="lib/peerjs.min.js"></script>
-<script src="words.js?v=2e779bc5"></script>
-<script src="game.js?v=aa0d4953"></script>
+<script src="words.js?v=a14bf2ff"></script>
+<script src="game.js?v=3149f2d3"></script>
 </body></html>
