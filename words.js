@@ -547,3 +547,372 @@ WEAPONS.push(
   { word: 'blaster', clue: 'The robot has a loud _.', cost: [0, 0, 120], hit: 5, far: 15, cool: .55, shot: '#ff5a1f', fx: 'boom', what: 'A blast that hits a whole group' },
   { word: 'thunder', clue: 'After the lightning came the _.', cost: [0, 0, 160], hit: 7, far: 8, cool: .8, all: true, bolt: true, what: 'Lightning hits all of them' },
 );
+
+
+// ---------- Words for older players. Tier 5: Years 3 and 4. Tier 6: Years 5 and 6 ----------
+[[5, `
+a[cc]ident|She dropped the glass by _.|c,ks
+a[ctu]ally|I thought it was a dog, but it was _ a fox.|chu,cu
+a[dd]ress|Write your _ on the front of the envelope.|d,dr
+app[ear]|Stars _ when the sky gets dark.|eer,ere
+a[rr]ive|The train will _ at ten o'clock.|r,ri
+bel[ie]ve|I can't _ my eyes!|ei,ee
+b[i]cycle|He rode his _ to school.|y,ie
+b[ui]ld|We are going to _ a den in the woods.|i,iu
+b[usi]ness|She runs a small _ from her kitchen.|uzi,isi
+cent[ury]|There are a hundred years in a _.|ery,uary
+cert[ai]n|Are you _ that you locked the door?|ia,e
+compl[ete]|One more piece and the puzzle is _.|eat,eet
+consid[er]|Please _ my idea before you say no.|or,ar
+contin[ue]|After lunch we will _ the story.|ew,oo
+de[scr]ibe|Can you _ what the thief looked like?|skr,sr
+di[ff]erent|No two snowflakes are the same. They are all _.|f,ffr
+exer[cise]|Running is good _ for your heart.|size,sice
+exper[ience]|Riding an elephant was an amazing _.|iance,ence
+exper[iment]|In science we did an _ with magnets.|ament,imant
+extr[eme]|Only a few plants survive in the _ heat.|eem,eam
+favou[rite]|Pizza is my _ food.|right,ret
+Febr[uary]|The shortest month of the year is _.|ary,uery
+forw[ard]|Take two steps _ and then turn left.|erd,ord
+gramm[ar]|Good _ helps people to understand your writing.|er,or
+h[eigh]t|The nurse measured my _ against the wall.|igh,ei
+imag[ine]|Close your eyes and _ you are on a beach.|in,een
+import[ant]|Remember to breathe. That is very _!|ent,unt
+int[ere]st|She has a real _ in fossils.|re,eri
+l[ear]n|I want to _ how to swim.|er,ur
+l[eng]th|Measure the _ of the table with a ruler.|en,ing
+mat[eri]al|Wool is a warm _ for a jumper.|iri,ear
+med[ici]ne|The vet gave our cat some _.|isi,ace
+nat[ur]al|Wood is a _ material, but plastic is not.|er,eur
+n[augh]ty|The _ puppy chewed my slippers.|or,ough
+not[ice]|Did you _ the owl in that tree?|iss,is
+o[cc]asion|We only use the best plates on a special _.|c,k
+often|How _ do you brush your teeth?
+opp[osite]|Hot is the _ of cold.|esite,osit
+ord[in]ary|It was just an _ day until the lion walked in.|en,an
+partic[ular]|Is there a _ book that you are looking for?|uler,eler
+pec[uliar]|There was a _ smell coming from the fridge.|ulier,uler
+perh[aps]|If it stops raining, _ we can go out.|apps,ups
+popul[ar]|Football is a very _ sport.|er,or
+po[sit]ion|The goalkeeper moved into _.|zit,sish
+pot[atoes]|We dug up some _ to make chips.|atos,atows
+pre[ss]ure|Too much _ will burst the balloon.|sh,s
+prob[ab]ly|Take a coat. It will _ rain.|erb,ub
+purp[ose]|He did not trip me on _. It was an accident.|us,oze
+qu[ar]ter|We ate a _ of the cake each.|or,er
+recent|There has been a lot of rain in _ weeks.
+regul[ar]|A square is a _ shape because all its sides are equal.|er,or
+rei[gn]|The queen's _ lasted for seventy years.|n,ng
+senten[ce]|Start every _ with a capital letter.|se,ss
+speci[al]|This is a _ edition of the book.|el,le
+str[ange]|I heard a _ noise in the attic.|ainge,anj
+su[pp]ose|I _ we had better go home now.|p,b
+s[ur]prise|Don't tell her about the party. It is a _.|er,ir
+theref[ore]|The path was flooded, and _ we turned back.|or,our
+th[ough]t|I _ it was Saturday, but it was Friday.|or,augh
+var[ious]|There are _ ways to cross the river.|ius,eous
+`], [6, `
+acco[mm]odate|The hotel can _ two hundred guests.|m,mb
+ach[ie]ve|If you work hard, you will _ your goal.|ei,ee
+an[c]ient|The _ Egyptians built the pyramids.|sh,t
+app[ar]ent|It soon became _ that we were lost.|er,are
+appre[ciate]|I really _ your help.|shiate,tiate
+att[ach]ed|He _ the wheels to the cart.|atch,ack
+av[aila]ble|Sorry, there are no seats _.|ala,aili
+aver[age]|To find the _, add the numbers and divide.|ige,idge
+a[wk]ward|There was an _ silence after his joke.|k,uk
+barg[ain]|These boots were half price. What a _!|in,en
+br[ui]se|I fell over and got a _ on my knee.|oo,u
+cat[e]gory|Which _ does this animal belong in?|a,i
+cem[etery]|The old _ is behind the church.|etary,atry
+comp[e]tition|She won first prize in the _.|i,a
+con[sc]ience|My guilty _ made me own up.|s,ch
+con[sc]ious|He was knocked out, but now he is _.|ch,s
+contro[ver]sy|The new rule caused a lot of _.|va,vur
+conven[ience]|There is a lift for your _.|iance,ence
+crit[ic]ise|Try not to _ him. He did his best.|is,iss
+cur[ios]ity|The locked box filled us with _.|ious,eos
+def[inite]ly|I will _ be there on time.|inate,inet
+desp[era]te|After days in the desert, he was _ for water.|ara,re
+deter[mine]d|She was _ to finish the race.|min,mind
+disas[tr]ous|The leaky tent made our holiday _.|ter,tur
+emba[rr]ass|Please don't _ me in front of my friends!|r,ra
+environ[ment]|Planting trees helps to protect the _.|mint,ement
+equi[pped]|The explorers were well _ for the ice.|ped,pt
+espe[cially]|I love fruit, _ mangoes.|shally,cialy
+exa[gg]erate|He tends to _. The fish was not that big!|g,dg
+exc[ell]ent|That was an _ goal!|el,ill
+exist[ence]|Some people believe in the _ of aliens.|ance,anse
+expl[ana]tion|I hope you have a good _ for this mess.|ena,aina
+famil[iar]|That song sounds _.|ier,ar
+for[eign]|She has visited many _ countries.|ein,egn
+gov[ern]ment|The _ makes the laws of a country.|er,en
+guar[an]tee|I _ that you will love this book.|en,in
+h[ara]ss|The gulls _ people for their chips.|arra,era
+hind[r]ance|The heavy bag was a _ on the climb.|er,ur
+ident[ity]|The spy kept her true _ a secret.|ety,aty
+i[mm]ediately|Stop that _!|m,me
+indi[vid]ual|Each _ snowflake is different.|vis,ved
+interf[ere]|Please do not _ with the experiment.|ear,eer
+interr[upt]|It is rude to _ when someone is speaking.|up,upped
+lang[uage]|French is a beautiful _.|uige,auge
+l[ei]sure|What do you do in your _ time?|e,ea
+light[n]ing|Thunder comes after a flash of _.|en,ne
+marve[ll]ous|What a _ view from the top!|l,le
+mis[chie]vous|The _ monkey stole my hat.|chei,chi
+mu[sc]le|Your heart is a very strong _.|ss,s
+ne[cess]ary|Is it _ to shout?|ccess,ces
+n[eigh]bour|Our _ feeds the cat when we are away.|ay,aigh
+nu[is]ance|That wasp is a real _.|si,s
+occu[rr]ed|The accident _ late at night.|r,re
+opp[or]tunity|This is a great _ to try something new.|er,ur
+parl[ia]ment|New laws are debated in _.|a,i
+persu[ade]|Can you _ Mum to let us stay up?|aid,ayed
+phys[ical]|PE stands for _ education.|icle,icel
+priv[ilege]|It was a _ to meet the astronaut.|iledge,elege
+pro[f]ession|Teaching is a rewarding _.|ff,ph
+pron[un]ciation|A dictionary shows the _ of each word.|oun,on
+q[ueue]|We joined the end of a very long _.|eue,ue
+reco[mm]end|I _ the chocolate cake.|m,mb
+rel[e]vant|Only write down facts that are _.|a,i
+rest[aur]ant|We ate noodles at a busy _.|er,uar
+rh[y]thm|Clap your hands to the _ of the drum.|i,e
+sacr[ifice]|Giving up his seat was a real _.|afice,ifise
+secr[etary]|The school _ answered the phone.|atary,etery
+sep[ar]ate|Please keep the raw meat _.|er,or
+shou[lder]|The parrot perched on her _.|lda,ldur
+sign[ature]|Please put your _ at the bottom of the form.|iture,ecture
+sin[cere]ly|She _ hoped that he would get better.|cer,sere
+sol[dier]|The _ marched past the palace.|jer,ger
+sto[mach]|My _ rumbled before lunch.|mack,muck
+su[ffi]cient|We have _ food for three days.|fi,ffe
+su[gg]est|I _ that we take the other path.|g,dj
+sy[mb]ol|The dove is a _ of peace.|nb,m
+syst[em]|Eight planets orbit the sun in our solar _.|im,um
+temp[er]ature|The _ fell below zero in the night.|ar,re
+thor[ough]|The detective made a _ search of the room.|our,er
+twel[f]th|December is the _ month of the year.|v,th
+var[ie]ty|The market sells a wide _ of cheese.|i,ei
+ve[ge]table|A carrot is a root _.|j,dge
+ve[hic]le|An ambulance is an emergency _.|ic,hec
+y[ach]t|They sailed around the bay in a _.|o,at
+`]].forEach(([tier, t]) => t.trim().split('\n').forEach(line => { const [w, clue, bad] = line.split('|'), m = /^(.*?)\[(.*?)\](.*)$/.exec(w), word = w.replace(/[[\]]/g, ''); if (WORDS[word]) return; WORDS[word] = m && !m[3].includes('[') && bad ? { word, tier, pre: m[1], mid: m[2], post: m[3], clue, bad: bad.split(',').map(b => b.replace('_', '')) } : { word, tier, clue }; }));
+
+// Sentences for words that often turn up on school spelling lists
+const SENT = {}; `
+door|Please shut the _ behind you.
+floor|The cat slept on the _.
+poor|The _ man had no coat.
+find|I can't _ my other shoe.
+kind|It was _ of you to help.
+mind|Do you _ if I sit here?
+behind|He hid _ the sofa.
+child|Every _ got a balloon.
+children|The _ played in the park.
+wild|Lions are _ animals.
+climb|Can you _ that tree?
+most|Who has the _ sweets?
+only|There is _ one biscuit left.
+both|I like _ of these books.
+old|My grandad is very _.
+cold|Ice is _.
+gold|The king had a _ crown.
+hold|Please _ my hand.
+told|She _ me a funny joke.
+every|I brush my teeth _ day.
+everybody|Hello, _!
+even|Two, four and six are _ numbers.
+great|We had a _ time at the beach.
+break|Be careful not to _ the plate.
+steak|Dad cooked a _ for tea.
+pretty|What a _ flower!
+beautiful|The sunset was _.
+after|We went home _ the party.
+fast|A cheetah is a very _ animal.
+last|Z is the _ letter of the alphabet.
+past|We walked _ the shop.
+father|Another word for dad is _.
+class|There are thirty children in my _.
+grass|Cows eat _.
+pass|Please _ me the salt.
+plant|Water the _ or it will die.
+path|Follow the _ through the woods.
+bath|I had bubbles in my _.
+hour|There are sixty minutes in an _.
+move|Please _ your bag.
+prove|Can you _ that you are right?
+improve|If you practise, you will _.
+sure|Are you _ about that?
+sugar|He puts _ in his tea.
+eye|The pirate had a patch over one _.
+could|I wish I _ fly.
+should|You _ always say thank you.
+would|What _ you like to eat?
+who|Guess _ is at the door!
+whole|She ate the _ cake!
+any|Are there _ apples left?
+many|How _ legs does a spider have?
+clothes|Put your dirty _ in the basket.
+people|Lots of _ came to the show.
+water|Fish live in _.
+again|That was fun. Let's do it _!
+half|Cut the apple in _.
+money|I keep my _ in a piggy bank.
+parents|My _ came to watch the play.
+Christmas|We open presents at _.
+because|I am happy _ it is my birthday.
+Monday|The day after Sunday is _.
+Tuesday|The day after Monday is _.
+Wednesday|The day after Tuesday is _.
+Thursday|The day after Wednesday is _.
+Friday|The day after Thursday is _.
+Saturday|The day after Friday is _.
+Sunday|The day after Saturday is _.
+don't|Please _ shout.
+can't|I _ reach the top shelf.
+didn't|She _ see the step.
+couldn't|He _ find his hat.
+hasn't|It _ stopped raining all day.
+it's|I think _ time for bed.
+I'll|If you wash up, _ dry.
+there|The park is over _.
+their|The twins put on _ coats.
+they're|My friends are late, but _ on the way.
+here|Come over _ and look at this.
+hear|I can _ the birds singing.
+see|I can _ the sea from my window.
+sea|We swam in the _.
+where|I don't know _ my shoes are.
+when|Wake me up _ we get there.
+what|Tell me _ you did today.
+why|I know _ the baby is crying.
+said|"Hello," _ the queen.
+were|We _ late for school.
+your|Is this _ hat?
+some|Would you like _ cake?
+come|Will you _ to my party?
+one|I have _ nose.
+two|I have _ ears.
+too|This soup is _ hot.
+to|We are going _ the zoo.
+friend|She is my best _.
+school|We walk to _ every day.
+house|There is a red _ at the end of the road.
+our|This is _ new car.
+quite|It is _ windy today.
+knee|I fell and cut my _.
+knight|The _ rode a white horse.
+write|I will _ a letter to Gran.
+jumped|The frog _ into the pond.
+running|He was _ to catch the bus.
+happily|The dog _ wagged its tail.
+badly|The team played _ and lost.
+table|Please set the _ for tea.
+little|A mouse is a _ animal.
+station|The train stopped at the _.
+fiction|A made-up story is called _.
+giant|The _ lived at the top of the beanstalk.
+magic|The wizard cast a _ spell.
+city|London is a very big _.
+race|I came first in the _.
+`.trim().split('\n').forEach(l => { const [w, s] = l.split('|'); SENT[w] = s; });
+
+// More treasure notes. The last value: 4 is for Years 3 to 6
+NOTES.push(
+  ['A frog sat on my chest and I could not see him. They were the same colour!', 'green', ['red', 'white']],
+  ['I like snow. My chest looks like snow too.', 'white', ['blue', 'red']],
+  ['The sun is out, and my chest is the same colour as the sun.', 'yellow', ['blue', 'purple']],
+  ['I have three chests. The red one has a rat in it. The white one has a cat in it. Which one is left?', 'blue', ['red', 'white']],
+  ['Pick a ripe strawberry and look at it. Now find the chest that matches.', 'red', ['green', 'yellow']],
+  ['My gems were in the green chest. Then I moved them to the purple chest.', 'purple', ['green', 'yellow']],
+  ['It is not the white chest. It is not the yellow chest. You can work it out!', 'orange', ['white', 'yellow']],
+  ['A carrot and my treasure chest look the same.', 'orange', ['green', 'blue']],
+  ['Dad thinks it is in the blue chest. Mum thinks it is in the red chest. Mum is right!', 'red', ['blue', 'green']],
+  ['If you like grapes, open the purple chest. Oh no, wait! That one is full of grapes. The gems are in the green one.', 'green', ['purple', 'red']],
+  ['Reluctant to trust anyone, the old miser told each servant a different colour. The cook, who alone was told the truth, heard him whisper "the shade of a ripe lemon".', 'yellow', ['red', 'blue', 'green'], 4],
+  ['Although the scarlet chest gleams invitingly, beware! Whoever lifts its lid will be soaked. Choose instead the hue of a cloudless summer sky.', 'blue', ['red', 'white', 'green'], 4],
+  ['Exactly one of these is true. The gems are in the red chest. The gems are not in the green chest. The gems are in the blue chest or the red chest.', 'white', ['red', 'green', 'blue'], 4],
+  ['Combine the colour of a post box with the colour of a sunflower. Paint a chest with the result, and there my fortune lies.', 'orange', ['red', 'yellow', 'purple'], 4],
+  ['The thief left emerald paint on the doorknob, and there were emerald drips all the way to the chest he had just finished painting.', 'green', ['blue', 'orange', 'white'], 4],
+  ['"It was too pale to be seen against the snow," sighed the explorer, "so I walked straight past my own treasure chest."', 'white', ['blue', 'red', 'green'], 4],
+  ['The first letters will guide you. Bring lanterns. Use every step.', 'blue', ['green', 'purple', 'white'], 4],
+  ['My chest is neither a primary colour nor the colour of grass, and nothing about it reminds me of a carrot.', 'purple', ['red', 'green', 'orange'], 4],
+  ['The king loathed yellow, distrusted white and had given away everything purple. He would only ever hide his gold in his favourite chest.', 'red', ['yellow', 'white', 'purple'], 4],
+  ['Unlike the ocean or the grass, my chest is warm in colour. Unlike a tomato, it is not red.', 'yellow', ['blue', 'green', 'red'], 4],
+);
+ASKS.push(
+  ['I want to draw the way to my house so that you can visit me.', 'map', ['bed', 'fish']],
+  ['My dog did a trick! I want to give him a treat.', 'bone', ['stone', 'key']],
+  ['I am making jam. I need something small, round and sweet.', 'berry', ['gem', 'wood']],
+  ['There is a fire! Quick, I need to put it out!', 'bucket', ['torch', 'wood']],
+  ['I am a baby penguin and I am very hungry.', 'fish', ['berry', 'flower']],
+  ['Grandad is so tired that he fell asleep on the floor. Poor Grandad!', 'bed', ['bucket', 'map']],
+  ['I want to make a ring for my mum. It must shine!', 'gem', ['stone', 'bone']],
+  ['A bee came to my garden, but it had nowhere to land.', 'flower', ['fish', 'key']],
+  ['My lantern flickered and died just as the tunnel split in two. I dare not take another step without some light.', 'torch', ['map', 'bucket', 'stone'], 4],
+  ['The archaeologist frowned. "Without some idea of where the ruins lie, we could wander this desert for a month."', 'map', ['torch', 'bed', 'bucket'], 4],
+  ['Exhausted by the night shift, the nurse longed for just one thing, and it was not breakfast.', 'bed', ['berry', 'fish', 'flower'], 4],
+  ['The old lock was rusty but unbroken. "Somebody must have it," muttered the jailer, patting his empty pockets.', 'key', ['bone', 'gem', 'torch'], 4],
+  ['The otter is a carnivore, so do not insult him by offering him fruit.', 'fish', ['berry', 'flower', 'wood'], 4],
+  ['We have flint and dry leaves, but once the leaves burn away we shall need fuel that lasts until dawn.', 'wood', ['bucket', 'stone', 'map'], 4],
+  ['The jeweller examined the empty setting. "The band is undamaged," she said, "but the centrepiece has vanished."', 'gem', ['key', 'bone', 'flower'], 4],
+  ['Our crops are withering and the stream is a mile away. We can fetch it ourselves if you give us something to carry it in.', 'bucket', ['torch', 'map', 'stone'], 4],
+  ['Mortar alone will not hold back the sea. Bring me something the tide cannot wash away.', 'stone', ['wood', 'flower', 'bed'], 4],
+  ['The bees have abandoned the meadow since the last bloom faded. Could you tempt them back?', 'flower', ['berry', 'gem', 'bone'], 4],
+);
+
+// Harder things for the puzzles. y: 4 is for Years 3 and 4 and up, 6 is for Years 5 and 6
+SORTS.push(
+  { y: 4, s: 'science', q: 'Is it a solid or a liquid?', a: 'Solid', b: 'Liquid', A: ['ice', 'sand', 'steel', 'wood', 'chalk'], B: ['milk', 'oil', 'honey', 'rain', 'vinegar'], f: 'Sand pours, but every grain is a tiny solid.' },
+  { y: 4, s: 'science', q: 'Does it have a backbone?', a: 'Vertebrate', b: 'Invertebrate', A: ['🐟 trout', '🐍 snake', '🐸 frog', '🦉 owl', '🦇 bat'], B: ['🐙 octopus', '🐌 snail', '🕷️ spider', '🪱 worm', '🦋 butterfly'], f: 'About 95 out of 100 kinds of animal have no backbone.' },
+  { y: 4, s: 'science', q: 'Will electricity flow through it?', a: 'Conductor', b: 'Insulator', A: ['copper wire', 'steel spoon', 'gold ring', 'iron nail'], B: ['rubber glove', 'plastic ruler', 'wooden stick', 'glass jar'], f: 'Metals conduct electricity. That is why wires are copper inside and plastic outside.' },
+  { y: 4, s: 'maths', q: 'Is it more or less than one half?', a: 'Less than half', b: 'More than half', A: ['1/3', '2/5', '3/8', '4/10', '2/9'], B: ['2/3', '3/5', '5/8', '6/10', '7/9'], f: 'Double the top number. If it is bigger than the bottom one, the fraction is more than a half.' },
+  { y: 4, s: 'english', q: 'What kind of word is it?', a: 'Noun', b: 'Adverb', A: ['castle', 'happiness', 'teacher', 'London', 'idea'], B: ['quickly', 'often', 'soon', 'carefully', 'yesterday'], f: 'A noun names something. An adverb tells you how, when or where.' },
+  { y: 6, s: 'maths', q: 'Is it a prime number?', a: 'Prime', b: 'Not prime', A: ['2', '7', '13', '19', '23', '31', '37'], B: ['1', '9', '15', '21', '27', '33', '39', '51'], f: 'A prime number has exactly two factors, itself and 1. So 1 is not prime.' },
+  { y: 6, s: 'science', q: 'Can the change be undone?', a: 'Reversible', b: 'Irreversible', A: ['melting ice', 'dissolving salt', 'freezing juice', 'mixing sand and water'], B: ['burning wood', 'baking a cake', 'rusting iron', 'frying an egg'], f: 'An irreversible change makes a new material.' },
+  { y: 6, s: 'english', q: 'Is the verb active or passive?', a: 'Active', b: 'Passive', A: ['The dog chased me.', 'Rain filled the pond.', 'She won the cup.'], B: ['I was chased.', 'The pond was filled.', 'The cup was won.'], f: 'In the passive, something is done to the subject.' });
+SEQS.push(
+  { y: 4, s: 'time', q: 'Start with the longest ago.', o: ['Stone Age', 'Romans', 'Vikings', 'Tudors', 'Victorians'] },
+  { y: 4, s: 'science', q: 'Follow your food. Start at the top.', o: ['mouth', 'food pipe', 'stomach', 'small intestine', 'large intestine'] },
+  { y: 4, s: 'science', q: 'Who eats who? Start with the producer.', o: ['🌿 grass', 'grasshopper', '🐸 frog', '🐍 snake', '🦅 hawk'] },
+  { y: 4, s: 'maths', q: 'Start with the smallest.', o: ['0.09', '0.4', '0.45', '0.5', '1.2'] },
+  { y: 4, s: 'science', q: 'Start with the planet nearest the sun.', o: ['Mercury', 'Venus', '🌍 Earth', 'Mars', 'Jupiter', 'Saturn'] },
+  { y: 6, s: 'maths', q: 'Start with the smallest.', o: ['1/4', '30%', '0.5', '3/5', '75%'] },
+  { y: 6, s: 'maths', q: 'Start with the coldest.', o: ['-12°C', '-7°C', '-3°C', '0°C', '5°C'] },
+  { y: 6, s: 'science', q: 'Follow the blood. Start at the heart.', o: ['heart', 'lungs', 'back to the heart', 'body'] });
+MATCHES.push(
+  { y: 4, s: 'places', q: 'Match each river to a city on it.', p: [['Thames', 'London'], ['Seine', 'Paris'], ['Nile', 'Cairo'], ['Tiber', 'Rome'], ['Severn', 'Worcester']] },
+  { y: 4, s: 'science', q: 'What does each part do?', p: [['heart', 'pumps blood'], ['lungs', 'take in air'], ['stomach', 'breaks down food'], ['skeleton', 'holds you up'], ['brain', 'thinks']] },
+  { y: 4, s: 'maths', q: 'Match the ones that are equal.', p: [['1/2', '0.5'], ['1/4', '0.25'], ['3/4', '0.75'], ['1/10', '0.1'], ['7/10', '0.7']] },
+  { y: 4, s: 'english', q: 'Match the words that mean the same.', p: [['enormous', 'huge'], ['ancient', 'very old'], ['furious', 'very angry'], ['silent', 'without a sound'], ['swift', 'fast']] },
+  { y: 6, s: 'maths', q: 'Match the ones that are equal.', p: [['1/5', '20%'], ['3/8', '37.5%'], ['3/5', '60%'], ['1/8', '12.5%'], ['7/10', '70%']] },
+  { y: 6, s: 'english', q: 'Match each word to its opposite.', p: [['ancient', 'modern'], ['generous', 'selfish'], ['expand', 'shrink'], ['scarce', 'plentiful'], ['transparent', 'opaque']] },
+  { y: 6, s: 'places', q: 'Which continent is it in?', p: [['Brazil', 'South America'], ['Egypt', 'Africa'], ['Japan', 'Asia'], ['Norway', 'Europe'], ['Canada', 'North America']] });
+TRUES.push(['Sound travels faster than light.', 0, 4], ['A spider is an insect.', 0, 4], ['Roots take in water.', 1, 4], ['All metals are magnetic.', 0, 4], ['The Romans built roads in Britain.', 1, 4], ['A right angle is 90 degrees.', 1, 4], ['0.5 is bigger than 0.35.', 1, 4], ['1/4 is bigger than 1/3.', 0, 4], ['Shadows are longest at midday.', 0, 4], ['A decade is ten years.', 1, 4],
+  ['Every multiple of 6 is a multiple of 3.', 1, 6], ['The moon makes its own light.', 0, 6], ['25% is the same as 1/4.', 1, 6], ['The angles in a triangle add up to 180 degrees.', 1, 6], ['Arteries carry blood away from the heart.', 1, 6], ['1 is a prime number.', 0, 6], ['-8 is warmer than -3.', 0, 6], ['Fungi are plants.', 0, 6]);
+SUBJECTS.english = 'Grammar and words';
+const YEARS = { 2: 'Year 2 (age 6 to 7)', 4: 'Years 3 and 4 (age 7 to 9)', 6: 'Years 5 and 6 (age 9 to 11)' };
+// Which puzzles older players get, and which ones each Puzzle Stone uses for them
+const OLD_KINDS = ['area', 'coord', 'line', 'machine', 'story', 'gram', 'angle', 'clock', 'order', 'sort', 'match', 'code', 'pipes', 'fraction', 'area', 'line', 'machine', 'story', 'gram'];
+const OLD_STONES = [['area', 'machine', 'line', 'match'], ['clock', 'angle', 'order', 'story'], ['story', 'coins', 'line', 'story'], ['code', 'machine', 'pipes', 'code'], ['sort', 'match', 'order', 'sort'], ['coord', 'match', 'coord', 'angle'], ['fraction', 'line', 'story', 'gram'], ['pipes', 'code', 'machine', 'gram']];
+// Tap the word: [question, sentence, the word or words to tap, year, why]
+const GRAMMAR = [
+  ['adverb', 'The old tortoise walked slowly to the pond.', 'slowly', 4, 'It tells you how he walked.'],
+  ['adjective', 'A fierce dragon slept in the cave.', 'fierce', 4, 'It describes the dragon.'],
+  ['verb', 'The pirates buried their gold at night.', 'buried', 4, 'It is what the pirates did.'],
+  ['conjunction', 'We stayed inside because the storm was close.', 'because', 4, 'It joins two parts of the sentence.'],
+  ['preposition', 'The key was hidden under the mat.', 'under', 4, 'It tells you where the key was.'],
+  ['pronoun', 'Sam waved when she saw the ship.', 'she', 4, 'It is used in place of Sam.'],
+  ['adverb', 'Yesterday the wizard lost a slipper.', 'Yesterday', 4, 'It tells you when.'],
+  ['possessive noun', "The giant's boots were on the stairs.", "giant's", 4, 'The boots belong to the giant.'],
+  ['conjunction', 'I will wait here until the bell rings.', 'until', 4, 'It joins two parts of the sentence.'],
+  ['determiner', 'I ate an enormous pancake.', 'an', 4, 'It comes before the noun and starts to tell you about it.'],
+  ['verb that shows it might happen', 'It might snow in the mountains tonight.', 'might', 6, 'It is a modal verb.'],
+  ['relative pronoun', 'The knight who saved us has vanished.', 'who', 6, 'It starts a relative clause about the knight.'],
+  ['subject', 'Slowly the ancient machine began to hum.', 'machine', 6, 'The machine is what began to hum.'],
+  ['object', 'The curious fox watched the campers.', 'campers', 6, 'The campers are what the fox watched.'],
+  ['adverb', 'Perhaps the treasure is fake.', 'Perhaps', 6, 'It tells you how likely something is.'],
+  ['abstract noun', 'Her courage amazed the whole crew.', 'courage', 6, 'You cannot touch courage.'],
+  ['modal verb', 'You should always check the map.', 'should', 6, 'It shows how strongly something is advised.'],
+  ['preposition', 'After the feast we sailed home.', 'After', 6, 'Here it is followed by a noun, the feast.'],
+];

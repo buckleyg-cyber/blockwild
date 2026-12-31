@@ -127,11 +127,22 @@ button.mine{background:var(--leaf);outline:4px solid var(--ink)}
 #up{top:10px}
 #side #bShop{background:#7fe0ee}#bShop.new{animation:glow_ 1s infinite alternate}@keyframes glow_{to{box-shadow:0 0 0 6px var(--sun)}}#shop h2{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap}.purse{display:inline-flex;gap:6px;align-items:center;background:var(--ink);color:#fff;border-radius:8px;padding:2px 14px;font-size:24px}.purse img{width:26px;height:26px}.tabs{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:12px}.tabs button{min-height:46px;font-size:18px;padding:4px 14px 8px;background:#fff}.tabs button[aria-pressed=true]{background:var(--sun);outline:4px solid var(--hot)}#shop .cards em{font-style:normal;font-size:16px;margin-top:3px}#shop .cards .far{color:#8a3a00}#shop .cards .save{background:#f1eefa}#shop .cards .have{background:#e8f7e0}#jobs button.goal{background:linear-gradient(90deg,#a8ecf5 var(--g),#fff var(--g))}
 @media(max-width:600px){.tabs button{font-size:15px;min-height:44px;padding:3px 8px 6px}}
+#side:not([data-open=bag]) .gbag,#side:not([data-open=menu]) .gmenu{display:none}#side .group{background:#fff}#side .group:after{content:" ▾"}#side .group[aria-expanded=true]{background:var(--ink);color:#fff}#side .gbag,#side .gmenu{animation:drop_ .14s}@keyframes drop_{from{transform:translateY(-10px);opacity:.3}}
+.panel .ear{position:absolute;top:10px;right:10px;min-height:46px;width:50px;padding:0 0 5px;font-size:23px;background:#fff}.panel:has(.ear) h2{padding-inline:52px}
+.chips .s{background:#fff0b8}.chips small{font-size:13px;opacity:.75}
+.pad{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;max-width:470px;margin:0 auto 8px}.pad button{width:60px;min-height:52px;padding:0 0 5px;font-size:26px;background:#fff}.ans{min-width:150px;display:inline-block;border-bottom:4px solid var(--hot);margin:4px 0 12px!important;min-height:1.2em}
+.axes{width:min(360px,100%,50vh);touch-action:manipulation;cursor:pointer;background:#fff;border:3px solid var(--ink);border-radius:8px}.axes path{stroke:#c3bcdf;stroke-width:1.5}.axes .ax{stroke:var(--ink);stroke-width:3}.axes text{font:700 13px Andika,sans-serif;text-anchor:middle;fill:var(--ink)}.axes circle{fill:var(--hot);stroke:var(--ink);stroke-width:3}.axes .x{stroke:#d22;stroke-width:3}
+.rail{position:relative;height:84px;margin:26px 34px 44px;border-bottom:8px solid var(--leaf);touch-action:none;cursor:grab}.rail u{position:absolute;bottom:-40px;transform:translateX(-50%);text-decoration:none;font-size:20px;height:30px}.rail u:before{content:"";position:absolute;left:50%;top:-16px;width:3px;height:14px;margin-left:-1px;background:#8d83b4}.rail .big_:before{height:20px;top:-20px;width:4px;background:var(--ink)}.rail .flag{position:absolute;bottom:0;font-size:50px;line-height:1;transform:translateX(-22%);pointer-events:none}
+.mach{margin:0 auto 6px;border-collapse:collapse;width:auto!important}.mach td,.mach th{border:3px solid var(--ink)!important;padding:4px 14px!important;font-size:24px;text-align:center!important;background:#fff}.mach th{background:#ece8fa}.mach .q{background:var(--sun)}
+.sentence{font-size:27px;line-height:2.1}.sentence button{min-height:46px;padding:2px 9px 5px;font-size:25px;font-weight:400;background:#fff;box-shadow:none;border-width:2px}.sentence .ok{background:#bfeaa8;font-weight:700}.sentence button:disabled{opacity:.4}
+.arc{width:min(460px,100%,74vh);touch-action:none;cursor:grab}.arc .half{fill:#fff}.arc path{stroke:var(--ink);stroke-width:2;fill:none}.arc text{font:700 11px Andika,sans-serif;text-anchor:middle}.arc .base{stroke-width:6}.arc .arm{stroke:var(--hot);stroke-width:12;stroke-linecap:round}.arc #wedge{fill:#ffd9a8;stroke:none}.arc circle{fill:var(--ink)}
+@media(max-width:600px){.pad button{width:50px;min-height:46px}.sentence{font-size:21px}.sentence button{font-size:20px;padding:0 6px 3px}.mach td,.mach th{padding:3px 8px!important;font-size:19px}}
+@media(max-height:700px){.pad{max-width:none}.pad button{min-height:46px}.axes{width:min(300px,46vh)}#pz .wall:not(.small){width:min(360px,100%)}}
 </style></head><body>
 <canvas id="c" aria-label="Block world. Move with the thumbstick, slide to look around."></canvas>
 <div id="hud" hidden>
   <div id="left"><div id="res"></div><div id="jobs"></div></div>
-  <div id="side"><button id="bMake">Make</button><button id="bBuild">Build</button><button id="bHero">Heroes</button><button id="bGear">Weapons</button><button id="bShop">Shop</button><button id="bBook">Book</button><button id="bRobot" hidden>Robot</button><button id="bSound" class="plain">Sound on</button><button id="bLevel" class="plain">Level: Normal</button><button id="bTeam" hidden>Play together</button><button id="bParent" class="plain">Parents</button><button id="bFull" class="plain" hidden>Full screen</button></div>
+  <div id="side" data-open=""><button id="bBuild">Build</button><button id="bShop">Shop</button><button id="bBag" class="group" aria-expanded="false">My things</button><button id="bMenu" class="group" aria-expanded="false">Menu</button><button id="bMake" class="gbag">Make</button><button id="bHero" class="gbag">Heroes</button><button id="bGear" class="gbag">Weapons</button><button id="bBook" class="gbag">Book</button><button id="bRobot" class="gbag" hidden>Robot</button><button id="bLevel" class="plain gmenu">Level: Normal</button><button id="bSound" class="plain gmenu">Sound on</button><button id="bTeam" class="gmenu" hidden>Play together</button><button id="bParent" class="plain gmenu">Parents</button><button id="bFull" class="plain gmenu" hidden>Full screen</button></div>
 </div>
 <div id="hearts" hidden></div>
 <div id="pal" hidden></div>
@@ -145,6 +156,6 @@ button.mine{background:var(--leaf);outline:4px solid var(--ink)}
 <div id="title"><h1>Blockwild</h1><div><button id="play" class="go" disabled>Loading</button><button id="team0" hidden>Play together</button><button id="full" class="plain" hidden>Full screen</button><button id="how" class="plain" hidden>Show me how</button></div></div>
 <script src="lib/three.min.js"></script>
 <script src="lib/peerjs.min.js"></script>
-<script src="words.js?v=a14bf2ff"></script>
-<script src="game.js?v=3149f2d3"></script>
+<script src="words.js?v=15eb19e4"></script>
+<script src="game.js?v=a5391174"></script>
 </body></html>
