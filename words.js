@@ -982,3 +982,276 @@ const DTALK = {
 };
 
 for (const f of FOES) if (f.word === 'slime' || f.word === 'spider') f.isle.push(8);
+
+
+// ---------- Extra challenge: the level above Years 5 and 6. Everything here is marked 8, so younger players never see it ----------
+YEARS[8] = 'Extra challenge (beyond Year 6)';
+// Tier 7: words from Years 7 to 9
+`
+a[cqu]aintance|He is only an _. I hardly know him.|qu,cq
+ach[ieve]ment|Climbing the tower was a great _.|eive,iev
+adol[esc]ent|Another word for a teenager is an _.|ess,ec
+all[eg]iance|The knight swore _ to his queen.|ig,ag
+an[aly]sis|The _ of the soil showed tiny traces of gold.|ali,ala
+ano[ny]mous|The letter was _, so nobody knew who had sent it.|ni,na
+a[ppall]ing|The weather was so _ that the race was called off.|pall,ppal
+arch[aeo]logist|The _ brushed the sand from an ancient pot.|ao,eao
+be[nef]icial|A good night's sleep is _ to your health.|nif,niff
+bi[zarre]|I had a _ dream about a singing teapot.|zzare,zare
+bur[eau]cracy|There was so much _ that we filled in nine forms.|o,ea
+caff[ei]ne|There is _ in coffee, and it keeps people awake.|ie,ee
+cam[ouf]lage|The chameleon uses _ to hide from its enemies.|of,uf
+cata[strophe]|The flood was a _ for the whole valley.|strophy,strofe
+char[act]eristic|Having hair is a _ of all mammals.|ect,ict
+coll[ea]gue|She shares an office with a _ from work.|e,ee
+c[oloss]al|A _ statue stood beside the harbour.|olos,ollos
+conc[ei]ted|He was so _ that he clapped for himself.|ie,ee
+cons[equ]ence|Being late was a _ of missing the bus.|iqu,aqu
+cont[empora]ry|A _ artist is one who is working today.|empo,empre
+corro[sion]|Rust is a kind of _.|tion,ssion
+cyl[in]der|A tin can is shaped like a _.|en,an
+dec[ei]ve|The spy used a false beard to _ the guards.|ie,ee
+deter[ior]ate|The old bridge began to _ in the damp air.|or,ier
+di[ssat]isfied|The _ customer asked for his money back.|sat,sset
+ecc[e]ntric|The _ inventor wore a teapot as a hat.|i,a
+entrepren[eur]|A person who starts a business is an _.|uer,eer
+etiq[uette]|Good _ means minding your manners at the table.|uet,ette
+ext[ra]ordinary|Nobody had ever seen such an _ creature.|r,re
+extr[ava]gant|A solid gold bath is far too _ for me.|avi,eva
+fa[sc]inating|I could read about volcanoes all day. They are _.|c,ss
+fl[uor]escent|The _ paint was so bright that it seemed to glow.|our,or
+forf[ei]t|They had to _ the match because their team was too small.|ie,i
+gr[ue]some|The ghost story had a _ ending.|u,ew
+hier[ar]chy|In a castle _, the king is at the top.|er,a
+hum[or]ous|The _ poem made everyone giggle.|our,er
+h[ypocr]ite|Only a _ breaks the rules that he makes for others.|ipocr,ypicr
+hyp[o]thesis|A _ is an idea that a scientist can test.|a,i
+illeg[ible]|His handwriting was so messy that it was _.|able,eble
+indispens[able]|A rope is _ when you climb a cliff.|ible,eble
+irresist[ible]|The smell of warm bread was _.|able,eble
+jeop[ar]dy|The leak put the whole mission in _.|er,or
+kal[ei]doscope|Turn the _ and watch the patterns change.|i,ie
+lab[yr]inth|The Minotaur lived in the middle of a _.|ry,er
+l[iais]on|She is the _ between the two teams.|ias,ais
+maint[en]ance|The spaceship needs regular _ to keep it flying.|ain,in
+man[oeu]vre|It took great skill to _ the ship into the harbour.|eu,oue
+med[iev]al|The _ castle was built eight hundred years ago.|ev,eiv
+met[eor]ologist|The _ warned us that a storm was coming.|er,ior
+mill[enn]ium|A thousand years is called a _.|en,ann
+min[ia]ture|The doll's house had a _ piano inside.|a,ai
+[mnem]onic|A _ is a clever trick for remembering something.|nem,mem
+notic[ea]ble|The crack was so thin that it was hardly _.|a,ia
+obs[ol]ete|Fast computers have made typewriters _.|al,il
+omniv[orous]|Bears are _, so they eat both plants and meat.|erous,ourous
+p[arall]el|The two rails of a train track are _.|aral,arral
+para[chute]|She jumped from the plane and opened her _.|shute,chut
+per[sev]erance|With _, she solved the puzzle on her tenth try.|serv,sav
+phen[om]enon|An eclipse is a rare natural _.|am,um
+plag[iar]ism|Copying someone else's story is called _.|ar,er
+[pn]eumonia|He was in hospital with _, an illness of the lungs.|n,kn
+p[ossess]ion|The gold coin was his most prized _.|osess,osses
+prej[ud]ice|It is _ to dislike people you have never met.|id,ad
+[psy]chology|The study of how people think is called _.|sy,pys
+que[stionnaire]|Please fill in this _ about your favourite foods.|stionaire,stionnare
+rec[eip]t|The shopkeeper gave me a _ for my new boots.|iep,ei
+ref[err]ed|The doctor _ her to a hospital.|er,ir
+rhet[or]ical|A _ question does not need an answer.|er,ar
+resil[ient]|A _ person bounces back when things go wrong.|iant,ent
+[rhin]oceros|The _ has thick grey skin and a horn.|rin,ryn
+s[ched]ule|We are two days behind _.|hed,ked
+s[ei]ze|The pirates planned to _ the ship at dawn.|ie,ee
+sil[hou]ette|I saw the dark _ of a wolf against the moon.|ou,uo
+sover[ei]gn|A king or queen is called a _.|ie,i
+spont[aneous]|Nobody planned it. The dance was completely _.|anious,enous
+str[ateg]y|You need a clever _ to win at chess.|atag,atig
+su[bt]le|There was only a _ hint of lemon in the cake.|tt,btt
+super[sede]|The new map will _ the old one.|cede,seed
+surv[ei]llance|The cameras keep the bank under _.|ie,ai
+syn[chron]ise|Before the mission, let's _ our watches.|cron,kron
+t[ech]nique|She has a clever _ for juggling five balls.|eck,eq
+tempor[ary]|This tent is only a _ home.|ery,y
+thre[sh]old|He stepped over the _ and into the dark hall.|shh,ch
+tranq[uil]|The lake was so _ that it looked like glass.|uill,ual
+turb[ul]ent|The plane shook as it flew through _ air.|al,il
+un[an]imous|Everyone voted yes, so the vote was _.|on,en
+unne[cess]ary|Taking an umbrella into a submarine is _.|ces,sess
+vac[uum]|Sound cannot travel through a _.|cuum,um
+ven[gea]nce|The ghost swore _ on the thief.|ge,ga
+ventr[ilo]quist|The _ made his puppet tell a joke.|iol,olo
+w[ei]rd|I heard a _ noise coming from the cellar.|ie,ee
+`.trim().split('\n').forEach(line => { const [w, clue, bad] = line.split('|'), m = /^(.*?)\[(.*?)\](.*)$/.exec(w), word = w.replace(/[[\]]/g, ''); if (!WORDS[word]) WORDS[word] = { word, tier: 7, pre: m[1], mid: m[2], post: m[3], clue, bad: bad.split(',') }; });
+
+TRUES.push(['Every square is also a rectangle.', 1, 8], ['Every rectangle is also a square.', 0, 8], ['Two odd numbers always add up to an even number.', 1, 8], ['Two odd numbers multiplied together make an even number.', 0, 8], ['2 is the only even prime number.', 1, 8], ['91 is a prime number.', 0, 8], ['97 is a prime number.', 1, 8], ['0.3 squared is 0.9.', 0, 8],
+  ['Only square numbers have an odd number of factors.', 1, 8], ['Multiplying always makes a number bigger.', 0, 8], ['Half of 1/3 is 1/6.', 1, 8], ['10% of 50 is the same as 50% of 10.', 1, 8], ['-7 multiplied by -2 is -14.', 0, 8], ['The angles in any quadrilateral add up to 360 degrees.', 1, 8], ['A triangle can have two obtuse angles.', 0, 8], ['If you double the sides of a square, its area doubles.', 0, 8],
+  ['An electron has a negative charge.', 1, 8], ['Atoms are bigger than cells.', 0, 8], ['Sound can travel through empty space.', 0, 8], ['Mercury is the hottest planet in the solar system.', 0, 8], ['Water expands when it freezes.', 1, 8], ['Diamonds are made of carbon.', 1, 8], ['Water is an element.', 0, 8], ['Gold is an element.', 1, 8],
+  ['Your mass is the same on the moon as it is on Earth.', 1, 8], ['In a vacuum, a hammer falls faster than a feather.', 0, 8], ['Light from the sun takes about eight minutes to reach us.', 1, 8], ['Most viruses are smaller than bacteria.', 1, 8], ['Plants only respire at night.', 0, 8], ['The right side of the heart pumps blood to the lungs.', 1, 8], ['Your DNA is found only in your blood.', 0, 8], ['A whale shark is a mammal.', 0, 8],
+  ['Lines of latitude run from pole to pole.', 0, 8], ['The equator passes through Brazil.', 1, 8], ['Magna Carta was sealed in 1215.', 1, 8], ['The Great Fire of London was in the 1500s.', 0, 8], ['The moon has weaker gravity than Earth.', 1, 8], ['An adverb can describe an adjective.', 1, 8]);
+SORTS.push(
+  { y: 8, s: 'science', q: 'Is it an element or a compound?', a: 'Element', b: 'Compound', A: ['oxygen', 'gold', 'carbon', 'iron', 'helium'], B: ['water', 'table salt', 'rust', 'carbon dioxide', 'sugar'], f: 'An element is made of just one kind of atom. A compound has two or more kinds joined together.' },
+  { y: 8, s: 'maths', q: 'Which numbers are prime?', a: 'Prime', b: 'Not prime', A: ['41', '53', '61', '67', '71', '79', '83', '97'], B: ['51', '57', '63', '77', '87', '91', '93', '119'], f: 'Try dividing by 3, 7 and 11. For example, 51 is 3 times 17, and 91 is 7 times 13.' },
+  { y: 8, s: 'english', q: 'Is it a simile or a metaphor?', a: 'Simile', b: 'Metaphor', A: ['as cold as ice', 'he ran like the wind', 'as quiet as a mouse', 'she sang like a bird'], B: ['the moon was a lamp', 'time is a thief', 'he has a heart of stone', 'the world is a stage'], f: 'A simile says that one thing is like another. A metaphor says that it is the other thing.' },
+  { y: 8, s: 'maths', q: 'Is the answer positive or negative?', a: 'Positive', b: 'Negative', A: ['-3 × -4', '-2 + 7', '5 - (-1)', '-12 ÷ -3', '(-5)²'], B: ['-3 × 4', '2 - 9', '-6 + 1', '12 ÷ -3', '-5 - 5'], f: 'Two negatives multiplied or divided make a positive. Taking away a negative is the same as adding.' },
+  { y: 8, s: 'maths', q: 'Is it more or less than two thirds?', a: 'Less than 2/3', b: 'More than 2/3', A: ['3/5', '0.6', '5/8', '65%', '4/7'], B: ['3/4', '0.7', '7/10', '68%', '5/6'], f: 'Two thirds is about 0.667, or 66.7%.' },
+  { y: 8, s: 'science', q: 'Is it a physical or a chemical change?', a: 'Physical', b: 'Chemical', A: ['water boiling', 'glass breaking', 'wax melting', 'sugar dissolving'], B: ['milk going sour', 'paper burning', 'a nail rusting', 'bread toasting'], f: 'A chemical change makes a new substance. A physical change does not.' },
+  { y: 8, s: 'places', q: 'Which side of the equator is it on?', a: 'Northern', b: 'Southern', A: ['Canada', 'Japan', 'Egypt', 'India', 'Iceland'], B: ['Australia', 'New Zealand', 'South Africa', 'Argentina', 'Madagascar'], f: 'The equator is the line round the middle of the Earth.' },
+  { y: 8, s: 'english', q: 'Is it a fact or an opinion?', a: 'Fact', b: 'Opinion', A: ['Iron is a metal.', 'Paris is in France.', 'Bats are mammals.', 'Ice floats on water.'], B: ['Gold looks best.', 'Paris is lovely.', 'Bats are creepy.', 'Winter is too long.'], f: 'A fact can be checked. An opinion is what someone thinks.' },
+  { y: 8, s: 'maths', q: 'Is it a square number or a cube number?', a: 'Square', b: 'Cube', A: ['16', '36', '49', '81', '100', '144'], B: ['8', '27', '125', '216', '343'], f: 'A square number is a number times itself. A cube number is a number times itself, and then times itself again.' });
+SEQS.push(
+  { y: 8, s: 'science', q: 'Start with the smallest.', o: ['electron', 'atom', 'cell', 'ant', 'whale'] },
+  { y: 8, s: 'maths', q: 'Start with the smallest.', o: ['0.6', '5/8', '66%', '0.7', '3/4'] },
+  { y: 8, s: 'maths', q: 'Start with the smallest.', o: ['-9', '-3.5', '-3', '-1/2', '0.1'] },
+  { y: 8, s: 'maths', q: 'Work them out. Start with the smallest.', o: ['3²', '√100', '4²', '3³', '2⁵'] },
+  { y: 8, s: 'time', q: 'Start with the longest ago.', o: ['Battle of Hastings', 'Magna Carta', 'Spanish Armada', 'Great Fire of London', 'First World War'] },
+  { y: 8, s: 'science', q: 'Start with the smallest part.', o: ['cell', 'tissue', 'organ', 'organ system', 'whole animal'] },
+  { y: 8, s: 'places', q: 'Start with the smallest place.', o: ['London', 'England', 'United Kingdom', 'Europe', 'the world'] },
+  { y: 8, s: 'science', q: 'Start with the longest wavelength.', o: ['red', 'yellow', 'green', 'blue', 'violet'] },
+  { y: 8, s: 'maths', q: 'Start with the fewest sides.', o: ['quadrilateral', 'pentagon', 'heptagon', 'octagon', 'decagon'] });
+MATCHES.push(
+  { y: 8, s: 'maths', q: 'Match the ones that are equal.', p: [['2⁵', '32'], ['3³', '27'], ['√169', '13'], ['5³', '125'], ['4² + 4', '20']] },
+  { y: 8, s: 'maths', q: 'If x is 5, match the ones that are equal.', p: [['3x', '15'], ['x²', '25'], ['2x + 7', '17'], ['4(x + 1)', '24'], ['x ÷ 5', '1']] },
+  { y: 8, s: 'english', q: 'Match each word to its meaning.', p: [['reluctant', 'not keen'], ['meticulous', 'very careful'], ['obstinate', 'stubborn'], ['serene', 'calm'], ['candid', 'honest']] },
+  { y: 8, s: 'english', q: 'What does each root mean?', p: [['aqua', 'water'], ['chron', 'time'], ['bio', 'life'], ['photo', 'light'], ['geo', 'earth']] },
+  { y: 8, s: 'english', q: 'What is each one an example of?', p: [['buzz and hiss', 'onomatopoeia'], ['the wind sang', 'personification'], ['six silly seals', 'alliteration'], ['as brave as a lion', 'simile'], ['I told you a million times', 'exaggeration']] },
+  { y: 8, s: 'science', q: 'Match each symbol to its element.', p: [['Fe', 'iron'], ['Au', 'gold'], ['Ag', 'silver'], ['Na', 'sodium'], ['He', 'helium']] },
+  { y: 8, s: 'science', q: 'What does each scientist study?', p: [['botanist', 'plants'], ['geologist', 'rocks'], ['astronomer', 'stars'], ['zoologist', 'animals'], ['meteorologist', 'weather']] },
+  { y: 8, s: 'places', q: 'Match each country to its capital city.', p: [['Australia', 'Canberra'], ['Canada', 'Ottawa'], ['Turkey', 'Ankara'], ['Brazil', 'Brasilia'], ['Norway', 'Oslo']] },
+  { y: 8, s: 'science', q: 'What do we measure in each unit?', p: [['newtons', 'force'], ['volts', 'voltage'], ['joules', 'energy'], ['hertz', 'frequency'], ['litres', 'volume']] });
+GRAMMAR.push(
+  ['subordinating conjunction', 'Although the bridge creaked, the knights marched across it.', 'Although', 8, 'It begins the subordinate clause.'],
+  ['adjective', 'The surprisingly cheerful ghost offered us biscuits.', 'cheerful', 8, 'It describes the ghost. "Surprisingly" is an adverb, because it describes "cheerful".'],
+  ['adverb', 'The friendly giant spoke quietly to the ugly silly toad.', 'quietly', 8, 'Not every word that ends in "ly" is an adverb. "Friendly", "ugly" and "silly" are adjectives.'],
+  ['object', 'After the storm the captain counted his sailors.', 'sailors', 8, 'The captain is the subject. The sailors are what he counted.'],
+  ['subject', 'Under the bridge lived an enormous troll.', 'troll', 8, 'Ask who lived there. It was the troll, even though it comes last.'],
+  ['noun made from a verb', 'Her sudden arrival startled the sleepy cat.', 'arrival', 8, 'It comes from the verb "arrive".'],
+  ['relative pronoun', 'The map that we found was drawn by a pirate.', 'that', 8, 'It links the clause "we found" to the map.'],
+  ['modal verb', 'The dragon must have eaten the last pancake.', 'must', 8, 'It shows that we are nearly certain.'],
+  ['possessive pronoun', 'That rusty old sword is mine.', 'mine', 8, 'It means "my sword", so it takes the place of the noun.'],
+  ['auxiliary verb', 'The robot was polishing its helmet.', 'was', 8, 'It helps the main verb, "polishing".'],
+  ['abstract noun', 'The brave squire was rewarded for his loyalty.', 'loyalty', 8, 'You cannot see or touch loyalty. "Brave" is an adjective.'],
+  ['preposition', 'The owl glided silently between the ruined towers.', 'between', 8, 'It shows where the owl was in relation to the towers.'],
+  ['superlative', 'The youngest wizard cast a better spell than her teacher.', 'youngest', 8, 'Superlatives often end in "est". "Better" is a comparative.'],
+  ['collective noun', 'A swarm of bees chased the greedy bear.', 'swarm', 8, 'One word names the whole group.'],
+  ['reflexive pronoun', 'The mirror showed the queen herself as a child.', 'herself', 8, 'It ends in "self" and refers back to the queen.'],
+  ['past participle', 'By sunset the thieves had vanished.', 'vanished', 8, 'It goes with "had" to make the past perfect.'],
+  ['proper noun', 'On our trip the captain sailed past Iceland at dawn.', 'Iceland', 8, 'It is the name of one place, so it has a capital letter.'],
+  ['conjunction', 'Nobody moved until the last echo had faded.', 'until', 8, 'It joins the two clauses.']);
+
+// The new puzzles. [message, the riddle's answer or a last word]
+const SECRETS = [['MEET ME AT MIDNIGHT', 'Bring a lantern!'], ['THE GOLD IS IN THE WELL', 'Now, who has a long rope?'], ['TRUST THE OLD ROBOT', 'He never tells a lie.'], ['LOOK BEHIND THE CLOCK', 'It was hidden there the whole time.'], ['THE DRAGON IS ASLEEP', 'Tiptoe!'], ['THE KEY IS IN THE CAKE', 'Chew carefully.'], ['DIG UNDER THE TALL PALM', 'Do not forget your spade.'], ['THE QUEEN IS A SPY', 'So that is why she wears a false nose.'],
+  ['HIDE THE MAP IN A BOOT', 'A smelly one, so nobody will look.'], ['FOLLOW THE WHITE OWL', 'She knows the way.'], ['THE WIZARD LOST HIS HAT', 'And his rabbit.'], ['WE SAIL WHEN IT IS DARK', 'Nobody will see us go.'], ['NEVER WAKE THE TROLL', 'He is grumpy before breakfast.'], ['THE BRIDGE IS A TRAP', 'Better swim.'], ['COUNT THE STONE STEPS', 'There are always thirteen.'], ['THE SHIP HAS A SECRET', 'It can fly!'],
+  ['ASK THE CAT FOR A CLUE', 'She only wants a fish in return.'], ['THE CROWN IS A FAKE', 'It is painted cheese.'], ['TAKE THE LEFT TUNNEL', 'The right one is full of bats.'], ['BURN THIS AFTER READING', 'Whoosh!'], ['THE MOON DOOR IS OPEN', 'It only opens once a month.'], ['A SPY IS IN THE KITCHEN', 'He is eating all the pies.'], ['SEND MORE CUSTARD', 'It is an emergency.'], ['THE STATUE CAN SEE YOU', 'Wave politely.'],
+  ['KNOCK THREE TIMES', 'Then say the magic word.'], ['THE TREASURE IS A BOOK', 'The best kind.'], ['WAIT FOR THE GREEN FLAG', 'Then run!'], ['THERE IS NO MONSTER', 'It was only the wind. Probably.'], ['BEWARE THE PINK SLIME', 'It tickles.'], ['THE CAPTAIN IS A GHOST', 'He walks through doors.'], ['TURN THE WHEEL TWICE', 'Listen for the click.'], ['THE PARROT KNOWS TOO', 'And he never stops talking.']];
+// Read between the lines: [text, question, answer, three wrong ones, why]
+const INFER = [
+  ['Mira pulled her scarf over her nose. Each breath made a small cloud, and the bucket by the well was solid all the way through.', 'What was the weather like?', 'Freezing cold', ['Foggy', 'Windy', 'Wet'], 'You can see your breath when it is cold, and the water in the bucket had turned to ice.'],
+  ['"What a lovely jumper," said Tom, looking at the ceiling. "I have always wanted one with a flashing pig on it."', 'What did Tom really think?', 'He did not like it', ['He wanted another one', 'He was afraid of pigs', 'He had one already'], 'He looked at the ceiling and not at the present. He was being polite.'],
+  ['The candle was still warm. A half-eaten plum lay on the desk, and the window banged open and shut in the wind.', 'What had probably just happened?', 'Someone left in a hurry', ['Nobody had been there for years', 'Someone had gone to bed', 'There had been a fire'], 'The candle was warm and the plum was not finished, so they had only just gone. The window was the way out.'],
+  ['Every time the bell rang, Captain Storm checked the door, then his watch, then the door again. His tea had a skin on it.', 'What was the captain doing?', 'Waiting for someone', ['Mending a watch', 'Hiding from someone', 'Enjoying his tea'], 'He kept looking at the door and the time. He had waited so long that his tea had gone cold.'],
+  ['The guard swore that he had not left his post all night. Snow had fallen since dusk. A single line of footprints led from his hut to the bakery and back.', 'What does this tell you about the guard?', 'He was not telling the truth', ['He was a good guard', 'He was afraid of snow', 'The baker had visited him'], 'The footprints started at his hut and came back to it, so he did leave.'],
+  ['"One more race?" panted Finn, holding the fence. His legs shook. Ada, who was not even pink in the face, shrugged and smiled.', 'Who is the fitter runner?', 'Ada', ['Finn', 'They are the same', 'It does not say anything about it'], 'Finn was panting and shaking. Ada was not even pink.'],
+  ['The old sailor would talk about any storm but one. When a child asked about the Silver Gull, he folded his hands, said it was late, and blew out the lamp.', 'How did he feel about the Silver Gull?', 'It was a painful memory', ['He had never heard of it', 'He thought it was funny', 'He was proud of it'], 'He was happy to talk about everything else, but this question made him end the evening.'],
+  ['The museum guide tapped the glass. "Notice," she said, "that the handle is worn smooth on the left side only."', 'What does the clue suggest about the owner?', 'They were left-handed', ['They were very rich', 'They never used it', 'They were a child'], 'Years of holding wear a handle smooth. It was always held on the left.'],
+  ['When the results were read out, Kofi clapped the winner loudly. Then he went to the cloakroom and stayed there until his eyes were no longer red.', 'How did Kofi feel?', 'Disappointed, but he hid it', ['Angry with the winner', 'Bored by the results', 'Pleased that he had won'], 'He clapped to be kind. His red eyes show that he had been crying.'],
+  ['The inn had forty rooms and one guest. Dust lay on the piano, and the menu still offered soup for a penny.', 'What is true about the inn?', 'It used to be much busier', ['It has just opened', 'It is full of music', 'It is very expensive'], 'Forty rooms and a piano were meant for lots of people. The dust and the old price show that those days have gone.'],
+  ['"I am sure the bridge is perfectly safe," said the mayor. "After you."', 'What did the mayor really think?', 'The bridge might not be safe', ['The view was lovely', 'It was rude to go first', 'The bridge was too short'], 'If the mayor were sure, he would not mind going first.'],
+  ['All the dogs in the village began to howl at noon. The birds went silent. Ten minutes later, the cups started to rattle on the shelves.', 'What was happening?', 'An earthquake', ['A thunderstorm', 'A birthday party', 'A burglary'], 'The animals felt it first. Then the ground shook enough to rattle the cups.'],
+  ['Grandad read the letter twice. He put it in his shirt pocket, not in the drawer with the others, and he hummed all through supper.', 'What sort of letter was it?', 'Good news', ['A bill', 'Bad news', 'A letter for someone else'], 'He read it twice, kept it close to him and hummed. All three show that he was happy.'],
+  ['The knight polished his armour every evening. There was not one scratch on it. "I have fought a hundred battles," he told the new recruits.', 'What might a clever recruit think?', 'He has not really been in battle', ['He must be very brave', 'His armour is too heavy', 'Polish is expensive'], 'After a hundred battles, armour would have at least one scratch.'],
+  ['Lin set out two plates, as she had every evening for years. Then she looked at them, and slowly put one back.', 'What has probably changed?', 'She now eats alone', ['She has a new plate', 'She is not hungry', 'She is having a party'], 'She laid two plates out of habit. Then she remembered that only one was needed.'],
+  ['The explorer drank the last drop, shook the bottle, and looked again at the lake that never seemed to get any closer.', 'What was the lake?', 'A mirage', ['A frozen lake', 'A painting', 'A swimming pool'], 'In a hot desert, light can play a trick that looks like water. You never reach it.'],
+  ['"The dog ate my homework," said Sam. His teacher raised one eyebrow. "Is that the same dog that ate it last week? The one your mother says you do not have?"', 'What did the teacher think?', 'Sam was making it up', ['The dog was ill', 'Sam should feed his dog', 'The homework was excellent'], 'She already knew that Sam did not have a dog.'],
+  ['The thief knew which stair creaked. She stepped over it in the dark without slowing down.', 'What can you work out?', 'She had been there before', ['She was afraid of the dark', 'She was very heavy', 'The stairs were new'], 'Only someone who knew the house would know about that stair.'],
+  ['Nobody told Ned that the picnic was off. He sat on the wall with his basket, watching the puddles grow.', 'Why was the picnic off?', 'It was raining', ['He forgot the food', 'It was too hot', 'He was too early'], 'The puddles were growing, so rain was falling.'],
+  ['The king asked for the honest opinion of his advisers. The last man to give one was now cleaning the stables. "It is a wonderful plan, your majesty," they all said.', 'Why did they praise the plan?', 'They were afraid of the king', ['It was the best plan ever', 'They wanted to clean stables', 'They had not heard the plan'], 'The last honest adviser was punished, so nobody dared to tell the truth.'],
+  ['The lighthouse keeper marked the wall each time the supply boat came. There were fifty-two marks, and the boat came once a week.', 'How long had the keeper been there?', 'About a year', ['About a month', 'About five years', 'Fifty-two days'], 'The boat came once a week, and there are fifty-two weeks in a year.'],
+  ['"Oh good," said Priya, as the rain ran down her neck and the bus drove away without her. "This day just keeps getting better."', 'What did Priya mean?', 'The day was going badly', ['She loves the rain', 'She likes walking', 'The bus was early'], 'She said the opposite of what she meant. That is called sarcasm.'],
+  ['The baker counted the buns again. There should have been a dozen. He looked at his son, who was very busy sweeping the same bit of floor, with sugar on his chin.', 'What had happened?', 'The son had eaten some buns', ['The buns were burnt', 'The baker could not count', 'A customer had bought them all'], 'The sugar on his chin gives him away, and he was trying hard to look busy.'],
+  ['Long after the others had stopped laughing at her drawing of a flying machine, she was still at her desk, adding a tail to keep it steady.', 'Which word describes her best?', 'Determined', ['Lazy', 'Cruel', 'Forgetful'], 'She did not let the laughter stop her. She kept making her idea better.'],
+  ['The two brothers sat at opposite ends of the long table. "Please tell him to pass the salt," said one to the cook.', 'What can you tell about the brothers?', 'They had fallen out', ['They were both cooks', 'They had lost their voices', 'They were twins'], 'They sat far apart, and one of them would not even speak to the other.'],
+  ['"There is plenty of soup," said Mother, filling three bowls. She said that she had eaten earlier. The pot was empty, and the bread was gone.', 'Why did Mother say that she had eaten?', 'So the others would not worry', ['She did not like soup', 'She was going out', 'She had broken her bowl'], 'There was not enough for four. She gave her share away and hid it from them.']];
+
+// ---------- Ancient Egypt. The time machine goes there. It is land 9, so Space moves up to 10 ----------
+LANDS.splice(9, 0, { name: 'Ancient Egypt', crystal: '#ffcf4a' }); for (const q of QUESTS) if (q.land === 9) q.land = 10;
+ANIMALS.push(
+  { word: 'hippo', clue: 'The big grey _ sits in the river all day.', isle: 9, many: 3, say: 75, fact: 'A hippo is not good at swimming. It walks along the bottom of the river!' },
+  { word: 'crocodile', clue: 'The _ has a long green tail and lots of teeth.', isle: 9, many: 3, say: 85, fact: 'A crocodile cannot stick out its tongue. You can!', syl: ['croc', 'o', 'dile'], how: 'CROK oh dial' },
+  { word: 'ibis', clue: 'The _ is a bird with a long bendy beak.', isle: 9, many: 4, say: 800, fact: 'An ibis pokes its long beak into the mud to find its lunch.' },
+  { word: 'jackal', clue: 'A _ looks like a small wild dog.', isle: 9, many: 3, say: 520, fact: 'Jackals are wild cousins of dogs. They howl to call to their family.' },
+  { word: 'scarab', clue: 'The _ is a beetle that rolls a ball.', isle: 9, many: 5, say: 1250, fact: 'A scarab rolls a ball of poo, and then it eats it! The Egyptians made lucky charms that looked like scarabs.' },
+  { word: 'donkey', clue: 'The _ has long ears and carries heavy bags.', isle: 9, many: 3, say: 260, fact: 'When the pyramids were built, donkeys carried the bags. Camels only became common there much later!' });
+PEOPLE.push(
+  { who: 'Nefret', at: [304, 308], isle: 9, roam: 10, plays: 'word', look: 'egscribe', lines: ['I am learning to be a scribe. There are hundreds of signs to learn. I know nine.', 'I wrote a letter to my friend. It was a bird, a foot and a snake. She thinks I want lunch.', 'My cat walked on my work with inky feet. My teacher gave her top marks.'] },
+  { who: 'Hemi', at: [288, 313], isle: 9, roam: 10, plays: 'race', look: 'egbuilder', lines: ['It takes about twenty years to build a pyramid. I should have brought more sandwiches.', 'My friend put a block in upside down. Nobody can tell.', 'We get bread and onions for lunch. That is why nobody stands close to me.'] },
+  { who: 'Meret', at: [321, 311], isle: 9, roam: 10, plays: 'trade', look: 'egfarmer', lines: ['The river floods my field every year. I say thank you! It leaves good mud behind.', 'I swapped two fish for a hat. Then the hat smelled of fish.', 'A hippo ate my beans. I did not ask for them back.'] },
+  { who: 'Khaba', at: [295, 300], isle: 9, roam: 10, plays: 'hide', look: 'egguard', lines: ['I am a very brave guard. I am only a little bit scared of the dark. And moths.', 'I tried to tell the Sphinx a joke. It has not laughed for a hundred years.', 'If you hear a groan in the pyramid, it is a mummy. Or it is my tummy.'] });
+QUESTS.push(
+  { id: 'egypt1', isle: 9, who: 'Nefret', name: 'The missing cat', gem: 16, intro: 'My cat has run away! She left inky paw prints on three stone tablets. The tablets are written in hieroglyphs. That is our picture writing. Will you help me read them?',
+    steps: [{ t: 'tablet', n: 3, d: 'Read the stone tablets', read: 'Follow the arrow to a stone tablet. Each picture stands for a sound. Use the key to read the word, and it will tell you where to look next!' },
+      { t: 'find', thing: 'cat', n: 1, at: [309, 285], d: 'Find the cat', read: 'The last tablet says that the cat is close to the Sphinx. Look in the shade on the north side!' }],
+    end: 'You found her! She was asleep in the shade. People in Egypt love cats, because cats catch the mice that eat our wheat. Hemi is building something huge. Go and see! He is by the builders\' yard.' },
+  { id: 'egypt2', isle: 9, who: 'Hemi', name: 'The biggest pyramid', gem: 18, intro: 'The king wants a pyramid. This one is only small, but it is my first! I have three blocks left to move, and my arms feel like noodles. Will you pull them for me?',
+    steps: [{ t: 'haul', n: 3, d: 'Pull the blocks to the yard', read: 'Pull the sledge to the builders\' yard. Stay on the wet sand! A sledge slides much more easily on wet sand. Then work out where the block goes.' }],
+    end: 'It is finished! The Great Pyramid has more than two million blocks. We only needed a few. A very old Egyptian painting shows a man pouring water in front of a sledge, to help it slide. Meret, the farmer, needs help too. Cross the river to find her.' },
+  { id: 'egypt3', isle: 9, who: 'Meret', name: 'The farmer\'s year', gem: 20, intro: 'There is hardly any rain in Egypt, so my wheat needs water from the River Nile. I have a clever machine to lift the water. But when is the right time? Can you help me?',
+    steps: [{ t: 'water', n: 1, d: 'Work the water lift', read: 'Go to the water lift by the river. First the river floods. Next we plant the seeds. Then we cut the wheat. Get the farmer\'s year right, and the water will flow!' },
+      { t: 'crop', n: 6, d: 'Gather the wheat', read: 'The wheat has turned gold! Walk through the field to gather it.' },
+      { t: 'market', n: 2, d: 'Swap at the market', read: 'Take the wheat to the market stall. We do not use coins here. We swap things! First count with our number signs. Then make the scales level.' }],
+    end: 'What a feast! We will have bread for the whole village. The river and its mud give us all our food. If you like spooky places, go and see Khaba. He guards the Great Pyramid.' },
+  { id: 'egypt4', isle: 9, who: 'Khaba', name: 'The mummy who cannot sleep', needs: 'egypt1', gem: 40, intro: 'Can you hear that groaning in the pyramid? The mummies cannot sleep! Their king\'s gold mask has fallen off, and they are all in a muddle. I would go in, but it is very dark. Will you go for me?',
+    steps: [{ t: 'levers', n: 3, d: 'Find the three levers', read: 'Go in and find the levers. Each lever opens a door. Watch out for the mummies! They only creep up when you are not looking at them. If one gets you, it will tickle you!' },
+      { t: 'mask', n: 1, d: 'Put the gold mask back', read: 'The last door is open! Go to the king\'s stone bed. The gold mask is on the floor next to it. Put it back where it belongs.' },
+      { t: 'sphinx', n: 3, d: 'Answer the Sphinx', read: 'The ground is shaking. The Sphinx is waking up! Go outside and stand in front of it. Answer its three riddles.' }],
+    end: 'Listen. No groaning! Only snoring. The time machine got in a muddle again, you know. This pyramid is about 4,500 years old. Gold masks like that came more than 1,000 years later! Now the Sphinx is your friend. Go and ride it!' });
+STONES.push({ name: 'Sun Stone', c: '#ffb52e', k: ['egnum', 'glyph', 'blocks', 'weigh'] }); OLD_STONES.push(['glyph', 'nile', 'blocks', 'weigh']);
+SORTS.push(
+  { s: 'time', q: 'Did they have it in Ancient Egypt?', a: 'Ancient Egypt', b: 'Only today', A: ['🍞 bread', '🐈 pet cat', 'reed boat', 'mirror', 'paper scroll'], B: ['📱 phone', '🚗 car', '📺 TV', '✈️ plane', '💡 light bulb'], f: 'People in Ancient Egypt had bread, boats, games and pets. They had no electricity!' },
+  { s: 'places', q: 'Where would you find it?', a: 'In the desert', b: 'In the river', A: ['🏜️ sand dunes', '🦂 scorpion', '🐪 camel', 'dry rocks'], B: ['🐟 fish', '⛵ boat', '🦛 hippo', '🐊 crocodile'], f: 'Most of Egypt is dry desert. The River Nile runs through the middle of it.' },
+  { y: 4, s: 'science', q: 'Could a farmer in Ancient Egypt grow it?', a: 'Yes', b: 'No, not yet', A: ['🌾 wheat', '🧅 onions', '🍇 grapes', 'lentils', 'barley'], B: ['🥔 potatoes', '🍅 tomatoes', '🌽 sweetcorn', '🍫 cocoa', '🌻 sunflowers'], f: 'Potatoes, tomatoes, sweetcorn, cocoa and sunflowers all came from the Americas, thousands of years later.' },
+  { y: 6, s: 'maths', q: 'Could it be one square layer of a pyramid?', a: 'Square number', b: 'Not square', A: ['9', '16', '25', '49', '64', '81', '121'], B: ['8', '12', '20', '32', '48', '60', '90'], f: 'A layer that is 7 blocks long and 7 blocks wide has 7 × 7 = 49 blocks. That is a square number.' },
+  { y: 8, s: 'time', q: 'Was it BC or AD?', a: 'BC', b: 'AD', A: ['Great Pyramid built', 'Tutankhamun is king', 'Rosetta Stone carved', 'death of Cleopatra', 'first hieroglyphs'], B: ['Rosetta Stone found', 'Tutankhamun\'s tomb found', 'Colosseum built', 'first Moon landing', 'Suez Canal opened'], f: 'Cleopatra died in 30 BC. That is about 2,500 years after the Great Pyramid was built, but only about 2,000 years before people landed on the Moon!' },
+  { y: 8, s: 'english', q: 'Where did the word start?', a: 'Egyptian word', b: 'Greek word', A: ['pharaoh', 'ibis', 'ebony', 'oasis'], B: ['hieroglyph', 'sarcophagus', 'obelisk', 'archaeology'], f: 'Pharaoh began as the Egyptian words for "great house". Hieroglyph comes from the Greek words for "holy" and "carving".' },
+  { y: 8, s: 'time', q: 'Old Kingdom or New Kingdom?', a: 'Old Kingdom', b: 'New Kingdom', A: ['Great Pyramid', 'Great Sphinx', 'King Khufu', 'Step Pyramid'], B: ['Tutankhamun', 'Ramesses the Great', 'Hatshepsut', 'Abu Simbel temples'], f: 'Old Kingdom kings built the great pyramids. About 1,000 years later, New Kingdom kings had hidden tombs in the Valley of the Kings.' });
+SEQS.push(
+  { s: 'science', q: 'How do we get bread?', o: ['🌱 plant seeds', '🌾 cut the wheat', 'make flour', '🍞 bake bread'] },
+  { s: 'time', q: 'How do you build a pyramid?', o: ['cut a block', 'pull it on a sledge', 'fill each layer', 'put the top on'], l: 1 },
+  { y: 4, s: 'science', q: 'Put the farmer\'s year in order.', o: ['the Nile floods', 'the water goes down', 'farmers plant seeds', 'the wheat grows', 'the wheat is cut'] },
+  { y: 4, s: 'time', q: 'Start with the longest ago.', o: ['Great Pyramid', 'Tutankhamun', 'Romans in Britain', 'Vikings in Britain', 'the first trains'] },
+  { y: 6, s: 'time', q: 'Start with the longest ago.', o: ['first hieroglyphs', 'Great Pyramid', 'Tutankhamun', 'Cleopatra', 'Roman York'] },
+  { y: 8, s: 'time', q: 'How did people learn to read hieroglyphs again? Start with the first.', o: ['The stone is carved', 'Hieroglyphs are forgotten', 'Soldiers find the stone', 'Young reads a king\'s name', 'Champollion cracks the code'] },
+  { y: 8, s: 'maths', q: 'Egyptians added unit fractions to make other fractions. Start with the smallest.', o: ['1/3 + 1/12', '1/3 + 1/6', '1/2 + 1/8', '1/2 + 1/6', '1/2 + 1/4'] },
+  { y: 8, s: 'time', q: 'Start with the longest ago.', o: ['Step Pyramid', 'Great Pyramid', 'last mammoths', 'Tutankhamun', 'Cleopatra'] });
+MATCHES.push(
+  { s: 'time', q: 'What did they use it for?', p: [['scroll', 'writing on'], ['reed boat', 'going on the river'], ['sandals', 'walking on hot sand'], ['mirror', 'seeing your face'], ['sledge', 'moving big blocks']], l: 1 },
+  { y: 4, s: 'english', q: 'What does each word mean?', p: [['pharaoh', 'king of Egypt'], ['scribe', 'person who writes'], ['hieroglyphs', 'picture writing'], ['papyrus', 'a reed used for paper'], ['tomb', 'place for a burial']] },
+  { y: 6, s: 'maths', q: 'What number is each Egyptian sign?', p: [['one stroke', '1'], ['heel bone', '10'], ['coil of rope', '100'], ['lotus flower', '1,000'], ['bent finger', '10,000']] },
+  { y: 8, s: 'english', q: 'Match each word to its meaning.', p: [['irrigation', 'bringing water to crops'], ['dynasty', 'a family of rulers'], ['delta', 'where a river meets the sea'], ['decipher', 'to work out a code'], ['artefact', 'an old object made by people']] },
+  { y: 8, s: 'time', q: 'Who was it?', p: [['Khufu', 'had the Great Pyramid built'], ['Hatshepsut', 'a woman who ruled as pharaoh'], ['Champollion', 'worked out hieroglyphs'], ['Howard Carter', 'found Tutankhamun\'s tomb'], ['Imhotep', 'planned the Step Pyramid']] },
+  { y: 8, s: 'maths', q: 'How many years apart? There was no year 0.', p: [['2560 BC to 1323 BC', '1,237 years'], ['196 BC to AD 1799', '1,994 years'], ['30 BC to AD 1969', '1,998 years'], ['1323 BC to AD 1922', '3,244 years']] });
+TRUES.push(['The Sphinx has the body of a lion.', 1], ['The Nile is a very long river.', 1], ['A scribe was a person who could write.', 1], ['The pyramids are made of ice.', 0], ['Children in Ancient Egypt watched TV.', 0], ['People in Ancient Egypt kept cats.', 1],
+  ['The Great Pyramid has more than two million blocks.', 1, 4], ['In Ancient Egypt, men wore eye paint too.', 1, 4], ['The Great Pyramid is about 500 years old.', 0, 4], ['The pyramid builders were paid with coins.', 0, 4], ['The word paper comes from papyrus.', 1, 4],
+  ['The River Nile flows from south to north.', 1, 6], ['Tutankhamun was a child when he became king.', 1, 6], ['Tutankhamun lived before the Great Pyramid was built.', 0, 6], ['A sledge is harder to pull on wet sand than on dry sand.', 0, 6], ['The Great Pyramid has a square base.', 1, 6],
+  ['Cleopatra lived nearer in time to the Moon landing than to the building of the Great Pyramid.', 1, 8], ['The Rosetta Stone has the same message in three kinds of writing.', 1, 8], ['Hieroglyphs could stand for sounds as well as whole words.', 1, 8], ['The Great Sphinx was built from blocks, just like a pyramid.', 0, 8], ['Some mammoths were still alive when the Great Pyramid was built.', 1, 8], ['Only men ever ruled as pharaoh.', 0, 8], ['Irrigation means keeping water away from crops.', 0, 8], ['The Egyptian calendar had 365 days.', 1, 8], ['The Great Pyramid was the tallest building in the world for more than 3,000 years.', 1, 8], ['The Rosetta Stone was found by Howard Carter.', 0, 8]);
+SIGNS.push('What music do mummies like best? Wrap music!', 'Why do mummies never go on holiday? They are scared to unwind!', 'Where do mummies park? On a double yellow lion. No, wait. That is the Sphinx!', 'How do you ring the bell at a pharaoh\'s house? Toot and come in!');
+// The eight treasures to find. He looks after each one and puts it back, because it belongs in Egypt
+const RELICS = [
+  { id: 'cat', word: 'cat', name: 'A bronze cat', clue: 'This little _ has gold rings in its ears.', fact: 'People in Ancient Egypt loved cats. A Greek traveller wrote that when a pet cat died, the whole family shaved off their eyebrows!' },
+  { id: 'jar', word: 'jar', name: 'A jar of eye paint', clue: 'The black eye paint is kept in a small _.', fact: 'Men, women and children all wore black paint around their eyes.' },
+  { id: 'scroll', word: 'scroll', name: 'A papyrus scroll', clue: 'The scribe wrote a long story on a _.', fact: 'This is made from papyrus, a tall reed that grows by the Nile. It gave us the word "paper"!' },
+  { id: 'sandals', word: 'sandals', name: 'A pair of sandals', clue: 'Put _ on your feet, because the sand is hot.', fact: 'King Tutankhamun had pictures of his enemies on the bottom of his sandals. He could step on them all day!' },
+  { id: 'necklace', word: 'necklace', name: 'A bead necklace', clue: 'She wore a _ of blue beads.', fact: 'The shiny blue beads were made from crushed sand and other things, baked until they shone.' },
+  { id: 'mirror', word: 'mirror', name: 'A metal mirror', clue: 'You can see your face in the _.', fact: 'This mirror is made of metal. Somebody had to polish it until they could see their face!' },
+  { id: 'game', word: 'game', name: 'A board game', clue: 'Two people can play this _.', fact: 'This game is called Senet. It has 30 squares. People played it more than 4,500 years ago, but nobody today is sure of the rules!' },
+  { id: 'amulet', word: 'amulet', name: 'A lucky amulet', clue: 'An _ is a charm that you wear for luck.', fact: 'This eye is a lucky charm. People wore it to keep them safe and well.' }];
+// tablets are for Year 2, tabletsOld for Years 3 to 6, tabletsTop for the extra challenge
+const ETALK = {
+  arrive: ['Welcome to Ancient Egypt!', 'You have gone back about 4,500 years, to the time when the pyramids were new. Read picture writing, pull giant blocks and explore the Great Pyramid. Look out for eight hidden treasures too!'],
+  sphinxAsleep: ['Shh! The Sphinx is asleep', 'It has the body of a lion and the head of a king. It has been asleep for a very long time. Khaba, the guard, knows more about it.'],
+  sphinxWake: ['The Sphinx is awake!', 'Two huge eyes blink at you. The Sphinx stretches like a cat, and sand falls off its back. "Well done, clever one," it says. "Nobody has ever got all three riddles right! Climb on, and I will show you Egypt."'],
+  tickle: ['Tickle, tickle! The mummy says you were not looking!', 'Hee hee! The mummy has very tickly fingers. Try again!', 'The mummy only wanted a cuddle. Keep your eyes on it!', 'Got you! The mummy gives you a tickle and a biscuit.'],
+  tablets: [{ w: 'sand', then: 'Sand! The cat ran over the sand. Go west, past the front of the Great Pyramid, to find the next tablet.' }, { w: 'lion', then: 'Lion! The cat went to see the big stone lion. That is the Sphinx! Go east to find it. The next tablet is on its north side.' }, { w: 'nap', then: 'Nap! The cat is having a nap in the shade. Look next to the Sphinx.' }],
+  tabletsOld: [{ w: 'desert', then: 'Desert! The cat ran into the desert. Go west, past the front of the Great Pyramid, to find the next tablet.' }, { w: 'sphinx', then: 'Sphinx! It has a lion\'s body and a king\'s head. Go east to find it. The next tablet is on its north side.' }, { w: 'shadow', then: 'Shadow! The sun is in the south at midday, so shadows point north. Look on the north side of the Sphinx.' }],
+  tabletsTop: [{ w: 'sandstorm', then: 'Sandstorm! The wind has blown sand over the paw prints. They lead west, past the south side of the Great Pyramid.' }, { w: 'guardian', then: 'Guardian! That must be the Sphinx, which seems to guard the pyramids. The next tablet is north of it.' }, { w: 'comfortable', then: 'Comfortable! In Egypt the midday sun is in the south, so the coolest, most comfortable spot is on the north side of the Sphinx.' }],
+  maskBack: ['Back where it belongs', 'You put the gold mask back in its place. All the mummies stop groaning. They yawn, pull up their bandages and start to dance! The gold mask of King Tutankhamun is real. It weighs about 10 kilograms, the same as ten bags of sugar. You can see it in Egypt today.'],
+};
+
+for (const f of FOES) if (f.isle.includes(2) && !f.boss) f.isle.push(9);
