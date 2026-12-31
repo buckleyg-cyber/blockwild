@@ -916,3 +916,69 @@ const GRAMMAR = [
   ['modal verb', 'You should always check the map.', 'should', 6, 'It shows how strongly something is advised.'],
   ['preposition', 'After the feast we sailed home.', 'After', 6, 'Here it is followed by a noun, the feast.'],
 ];
+
+// ---------- Dinosaur Island: the time machine goes there. It is land 8, so Space moves up to 9 ----------
+LANDS.splice(8, 0, { name: 'Dinosaur Island', crystal: '#9be04a' }); for (const q of QUESTS) if (q.land === 8) q.land = 9;
+// syl: the tiles he spells it with. how: how to say it. mya: millions of years ago. len: metres long (for the pteranodon it is wing tip to wing tip)
+ANIMALS.push(
+  { word: 'triceratops', clue: 'A _ has three horns on its face.', isle: 8, dino: 1, many: 3, say: 110, fact: 'Triceratops means "three horned face". Its head was longer than a grown-up is tall!', syl: ['tri', 'cer', 'a', 'tops'], how: 'try SERRA tops', eats: 'plants', mya: 67, len: 9 },
+  { word: 'stegosaurus', clue: 'The _ has big plates along its back.', isle: 8, dino: 1, many: 3, say: 130, fact: 'Stegosaurus died out about 80 million years before T. rex. They never met!', syl: ['steg', 'o', 'saur', 'us'], how: 'STEG oh SORE us', eats: 'plants', mya: 150, len: 9 },
+  { word: 'diplodocus', clue: 'The _ has a very long neck and a very long tail.', isle: 8, dino: 1, many: 2, say: 70, fact: 'Diplodocus was longer than two buses. Most of it was neck and tail!', syl: ['dip', 'lod', 'o', 'cus'], how: 'dip LOD oh cus', eats: 'plants', mya: 152, len: 26 },
+  { word: 'ankylosaurus', clue: 'An _ has a hard club on the end of its tail.', isle: 8, dino: 1, many: 2, say: 100, fact: 'Ankylosaurus had bony armour. A swing of its tail club could break bones!', syl: ['an', 'ky', 'lo', 'saur', 'us'], how: 'an KY loh SORE us', eats: 'plants', mya: 67, len: 8 },
+  { word: 'iguanodon', clue: 'The _ has a sharp spike on each thumb.', isle: 8, dino: 1, many: 3, say: 180, fact: 'Iguanodon was found in England about 200 years ago. At first, people put its thumb spike on its nose!', syl: ['i', 'gua', 'no', 'don'], how: 'ig WAH no don', eats: 'plants', mya: 125, len: 10 },
+  { word: 'velociraptor', clue: 'A _ is small and quick, and it has feathers.', isle: 8, dino: 1, many: 3, say: 700, fact: 'A real velociraptor was only as big as a turkey, and it had feathers!', syl: ['ve', 'loc', 'i', 'rap', 'tor'], how: 'vel OSS ee RAP tor', eats: 'meat', mya: 73, len: 2 },
+  { word: 'pteranodon', clue: 'The _ glides over the sea on huge wings.', isle: 8, dino: 1, many: 2, say: 900, fact: 'A pteranodon is not a dinosaur. It is a flying reptile! The first letter in its name is silent.', syl: ['pter', 'an', 'o', 'don'], how: 'teh RAN oh don', eats: 'fish', mya: 85, len: 6 },
+  { word: 'spinosaurus', clue: 'The _ has a tall sail on its back.', isle: 8, dino: 1, many: 2, say: 90, fact: 'Spinosaurus was even longer than T. rex. It stood in rivers and ate fish.', syl: ['spi', 'no', 'saur', 'us'], how: 'SPY no SORE us', eats: 'fish', mya: 97, len: 14 },
+  { word: 'tyrannosaurus', clue: 'The mighty _ has huge teeth and tiny arms.', isle: 8, dino: 1, many: 1, say: 55, fact: 'Tyrannosaurus rex means "tyrant lizard king". Its longest teeth were as long as bananas!', syl: ['ty', 'ran', 'no', 'saur', 'us'], how: 'tie RAN oh SORE us', eats: 'meat', mya: 67, len: 12 });
+PEOPLE.push(
+  { who: 'Tansy', at: [5, 306], isle: 8, roam: 10, plays: 'hide', look: 'explorer', lines: ['I can tell who has walked past by looking at the mud. You had toast for breakfast. That one was a guess.', 'If a footprint is bigger than a bath, walk the other way.', 'I followed some tracks all morning. They were mine.'] },
+  { who: 'Digby', at: [12, 312], isle: 8, roam: 10, plays: 'trade', look: 'racer', lines: ['I found a very old bone! Then I found out it was my lunch.', 'You have to brush the dirt off slowly. Bones do not like to be tickled.', 'I have dug ninety nine holes today. I fell in most of them.'] },
+  { who: 'Nell', at: [-12, 312], isle: 8, roam: 10, plays: 'word', look: 'gardener', lines: ['Shh! The eggs are asleep. I read them a story.', 'A baby stegosaurus sneezed on me today. I need a new hat.', 'Do not sit on the nest. That is my job.'] },
+  { who: 'Ash', at: [4, 295], isle: 8, roam: 10, plays: 'race', look: 'knight', lines: ['The volcano is only grumbling. It has not had its breakfast.', 'I wear metal boots because the ground is hot. Now my feet are hot and loud.', 'There are three secret doors up there. I have opened none of them.'] });
+QUESTS.push(
+  { id: 'dino1', isle: 8, who: 'Tansy', name: 'The giant footprints', gem: 16, intro: 'Look at these giant footprints! Someone big is hiding in the jungle. I have a compass, but my legs are tired. Will you follow the tracks for me?',
+    steps: [{ t: 'track', n: 4, d: 'Follow the footprints', read: 'Walk to the footprints and look at them. Work out which way they go: north, east, south or west. Then follow them!' },
+      { t: 'animal', word: 'stegosaurus', d: 'Meet the hidden dinosaur', read: 'The tracks stop here. Can you see something with big plates along its back? Go and say hello!' }],
+    end: 'A stegosaurus! Did you know it never met T. rex? T. rex came about 80 million years later. The time machine got in a muddle, and it brought dinosaurs from different times to one island!' },
+  { id: 'dino2', isle: 8, who: 'Digby', name: 'The bone puzzle', gem: 18, intro: 'I am making a dinosaur museum! I have a sign and a desk, but I have no dinosaurs. The bones are under the dirt. Will you help me dig?',
+    steps: [{ t: 'dig', n: 4, d: 'Dig up fossils', read: 'Go to a pile of dirt with a red flag. My map will tell you which square to dig. Old bones like these are called fossils.' },
+      { t: 'bones', n: 1, d: 'Build the skeleton', read: 'Take the bones to the museum desk. Put each bone in the right place to build a skeleton!' },
+      { t: 'teeth', n: 1, d: 'Sort the teeth', read: 'I found some teeth too! Go back to the museum desk. Flat teeth grind up plants. Sharp teeth cut meat. Can you sort them?' }],
+    end: 'Look at that! A real skeleton in my museum. You can come back to the desk and build more. Nell could use your help too. She is by the nest.' },
+  { id: 'dino3', isle: 8, who: 'Nell', name: 'The last eggs', gem: 20, intro: 'I found three eggs all on their own. No mum, no dad! I can only keep two of them warm. Will you look after the other one?',
+    steps: [{ t: 'egg', n: 3, d: 'Look after the egg', read: 'Go to the nest. First, choose an egg. Next, keep it warm until the right time. Then help it to hatch!' },
+      { t: 'feed', n: 3, d: 'Feed your baby dinosaur', read: 'Your baby is hungry! Feed it three times. It grows a little bit each time.' }],
+    end: 'Look how big you both are! Your dinosaur is strong enough to ride now. It will follow you, even in the time machine. Ash is by the volcano and looks worried. Can you go and see what is wrong?' },
+  { id: 'dino4', isle: 8, who: 'Ash', name: 'Wake up, T. rex!', needs: 'dino3', gem: 40, intro: 'Can you hear that roar? T. rex has been roaring in his sleep for days. I think the fire stone will help, but it is behind three secret doors. Are you brave enough?',
+    steps: [{ t: 'doors', n: 3, d: 'Open the secret doors', read: 'The doors are in the rocks next to the volcano. Each one has a number code. Crack the code to open it!' },
+      { t: 'find', thing: 'firestone', n: 1, at: [0, 283], d: 'Get the fire stone', read: 'The doors are open! The fire stone is glowing in the secret cave. Go in and pick it up.' },
+      { t: 'chase', n: 5, d: 'Run to the stone gates', read: 'T. rex is awake, and he is coming! Run to the stone gates. Answer quickly at each gate to shut it behind you!' },
+      { t: 'tooth', d: 'Find out what is wrong', read: 'T. rex has stopped. He is crying! Go up to him very slowly and find out why.' }],
+    end: 'So he was not angry at all. He only had toothache! Now the island is quiet, and you have a T. rex for a friend. You can ride him! You are a real dinosaur explorer.' });
+STONES.push({ name: 'Dino Stone', c: '#7fb83a', k: ['size', 'teeth', 'dig', 'bones'] }); OLD_STONES.push(['size', 'teeth', 'dig', 'bones']);
+SORTS.push(
+  { s: 'science', q: 'What did they eat?', a: 'Ate plants', b: 'Ate meat', A: ['triceratops', 'stegosaurus', 'diplodocus', 'iguanodon'], B: ['T. rex', 'velociraptor', 'allosaurus', 'megalosaurus'], f: 'Plant eaters had flat teeth. Meat eaters had sharp teeth.', l: 1 },
+  { s: 'science', q: 'Is it alive today?', a: 'Alive today', b: 'Died out', A: ['🐊 crocodile', '🦈 shark', '🐢 turtle', '🐓 hen'], B: ['T. rex', 'mammoth', 'dodo', 'triceratops'], f: 'When every one of an animal has died, we say it is extinct.' },
+  { y: 4, s: 'science', q: 'Is it a dinosaur or a different reptile?', a: 'Dinosaur', b: 'Not a dinosaur', A: ['ankylosaurus', 'spinosaurus', 'iguanodon', 'velociraptor'], B: ['pteranodon', 'plesiosaur', 'ichthyosaur', '🐊 crocodile'], f: 'Dinosaurs lived on land with their legs straight under them. Flying and sea reptiles were different animals.' },
+  { y: 6, s: 'science', q: 'When did it live?', a: 'Jurassic', b: 'Cretaceous', A: ['stegosaurus', 'diplodocus', 'allosaurus', 'brachiosaurus'], B: ['T. rex', 'triceratops', 'velociraptor', 'ankylosaurus'], f: 'The Jurassic ended about 145 million years ago. Then the Cretaceous began.' });
+SEQS.push(
+  { s: 'science', q: 'How does a dinosaur grow?', o: ['nest', '🥚 egg', 'baby', 'big dinosaur'] },
+  { s: 'time', q: 'Which came first? Start long ago.', o: ['🦕 dinosaurs', 'mammoths', '🏰 castles', '🚗 cars'], l: 1 },
+  { y: 4, s: 'science', q: 'How is a fossil made?', o: ['the animal dies', 'mud covers it', 'the mud turns to rock', 'bones turn to stone', 'someone digs it up'] },
+  { y: 4, s: 'maths', q: 'Start with the shortest.', o: ['velociraptor 2 m', 'triceratops 9 m', 'iguanodon 10 m', 'T. rex 12 m', 'diplodocus 26 m'] },
+  { y: 6, s: 'time', q: 'Start with the longest ago.', o: ['Triassic', 'Jurassic', 'Cretaceous', 'Ice Age', 'Stone Age farmers'] });
+MATCHES.push(
+  { s: 'science', q: 'What did it have on its body?', p: [['triceratops', 'three horns'], ['stegosaurus', 'back plates'], ['ankylosaurus', 'tail club'], ['diplodocus', 'long neck'], ['T. rex', 'tiny arms']], l: 1 },
+  { y: 4, s: 'english', q: 'What does each part of the name mean?', p: [['saurus', 'lizard'], ['tri', 'three'], ['rex', 'king'], ['raptor', 'thief'], ['ptero', 'wing']] },
+  { y: 6, s: 'science', q: 'What did it use it for?', p: [['sharp teeth', 'slicing meat'], ['flat teeth', 'grinding plants'], ['tail club', 'fighting back'], ['long neck', 'reaching leaves'], ['hollow bones', 'being light']] });
+TRUES.push(['T. rex had tiny arms.', 1], ['Dinosaurs hatched from eggs.', 1], ['People lived at the same time as T. rex.', 0], ['Triceratops ate meat.', 0], ['Fossils can be very old bones.', 1], ['Dinosaur means "terrible lizard".', 1, 4], ['Pteranodon was a dinosaur.', 0, 4], ['Stegosaurus lived before T. rex.', 1, 4], ['Birds are the living family of the dinosaurs.', 1, 6], ['Most kinds of dinosaur died out about 66 years ago.', 0, 6]);
+SIGNS.push('What do you call a dinosaur with one eye? Do you think he saw us!', 'Why can you never hear a pterodactyl in the toilet? Because the P is silent!', 'What is a T. rex\'s favourite number? Eight. He ate everything!', 'What do you get if a dinosaur scores a goal? A dino score!');
+const BABY = ['Spike', 'Rocky', 'Biscuit', 'Stompy', 'Bean', 'Comet'];
+const DTALK = {
+  arrive: ['Welcome to the time of the dinosaurs!', 'You have gone back millions of years, long before there were any people. Look for footprints, dig for bones and find secret doors. The dinosaurs here are friendly, but do not wake T. rex!'],
+  sleep: ['Shh! T. rex is asleep', 'He is snoring very loudly. Walk away on your tiptoes! Ash, by the volcano, knows more about him.'],
+  tooth: { text: 'T. rex sits down with a bump. A big tear rolls down his nose. He opens his mouth, and you see a wobbly brown tooth at the back. He holds his cheek with one tiny arm and says, "Owww!"', ask: 'Why was T. rex roaring?', a: 'His tooth hurts', b: ['He wants to eat you', 'He lost his teddy'], then: 'You are right! He is not angry. That bad tooth has to come out. Spell the magic word and pull!', word: 'tooth', clue: 'The dentist pulled out the bad _.', after: 'Pop! Out it comes. T. rex gives you a huge, wet lick. Yuck! He wants to be your friend.' },
+  eggs: [{ c: '#e23d4b', k: 'triceratops', clue: 'The egg with red spots is a triceratops. It will have three horns.' }, { c: '#3f73e0', k: 'stegosaurus', clue: 'The egg with blue spots is a stegosaurus. It will have plates on its back.' }, { c: '#4fae3a', k: 'iguanodon', clue: 'The egg with green spots is an iguanodon. It will have spiky thumbs.' }],
+};
+
+for (const f of FOES) if (f.word === 'slime' || f.word === 'spider') f.isle.push(8);
