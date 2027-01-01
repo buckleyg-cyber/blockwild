@@ -264,11 +264,14 @@ button.mine{background:var(--leaf);outline:4px solid var(--ink)}
 .ca-side{display:flex;gap:14px;align-items:center;justify-content:center;margin-bottom:10px}.ca-side .ca-ban,.ca-side .ca-clues{margin:0}.ca-side .ca-ban{flex:none}
 @media(max-width:600px){.ca-side{gap:8px}.ca-side .ca-ban.six{width:104px}.ca-side .ca-clues{font-size:16px}.ca-side .ca-clues li{padding:2px 7px}.ca-gear{max-height:20vh}}
 .ca-two>div:first-child{position:sticky;top:-18px;align-self:flex-start;z-index:1;background:var(--pale);padding:18px 4px 4px}@media(max-width:600px){.ca-two>div:first-child{align-self:stretch;display:grid;place-items:center}}
+#grown{font-size:17px;padding:6px 18px 10px;opacity:.92}#grown.due{background:var(--sun)}#kList td:last-child{text-align:right}#kList button{min-height:44px}#kMsg:empty{margin:0}
+#panel:not([hidden])~#title{visibility:hidden}
+@media(max-height:480px){#title{padding:3vh 12px 2vh}#title h1{font-size:64px}#title div{grid-template-columns:repeat(4,auto);gap:10px}#title #play,#title #off{grid-column:1/-1}}
 #off{margin:0;padding:6px 14px 8px;border-radius:8px;background:#ffffffe6;color:var(--ink);font-size:16px}@media(max-height:480px){#title{padding:5vh 16px 4vh}#title h1{font-size:64px}#title div{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 12px}#title .go{margin:0 25%;font-size:28px;padding:8px 46px 12px}#off{font-size:15px;padding:3px 12px 5px}}</style></head><body>
 <canvas id="c" aria-label="Block world. Move with the thumbstick, slide to look around."></canvas>
 <div id="hud" hidden>
   <div id="left"><div id="res"></div><div id="jobs"></div></div>
-  <div id="side" data-open=""><button id="bBuild">Build</button><button id="bShop">Shop</button><button id="bBag" class="group" aria-expanded="false">My things</button><button id="bMenu" class="group" aria-expanded="false">Menu</button><button id="bMake" class="gbag">Make</button><button id="bHero" class="gbag">Heroes</button><button id="bGear" class="gbag">Weapons</button><button id="bBook" class="gbag">Book</button><button id="bRobot" class="gbag" hidden>Robot</button><button id="bLevel" class="plain gmenu">Level: Normal</button><button id="bLook" class="plain gmenu">Graphics: best</button><button id="bSound" class="plain gmenu">Sound on</button><button id="bTeam" class="gmenu" hidden>Play together</button><button id="bParent" class="plain gmenu">Parents</button><button id="bFull" class="plain gmenu" hidden>Full screen</button></div>
+  <div id="side" data-open=""><button id="bBuild">Build</button><button id="bShop">Shop</button><button id="bBag" class="group" aria-expanded="false">My things</button><button id="bMenu" class="group" aria-expanded="false">Menu</button><button id="bMake" class="gbag">Make</button><button id="bHero" class="gbag">Heroes</button><button id="bGear" class="gbag">Weapons</button><button id="bBook" class="gbag">Book</button><button id="bRobot" class="gbag" hidden>Robot</button><button id="bLevel" class="plain gmenu">Level: Normal</button><button id="bLook" class="plain gmenu">Graphics: best</button><button id="bSound" class="plain gmenu">Sound on</button><button id="bMusic" class="plain gmenu">Music: on</button><button id="bTeam" class="gmenu" hidden>Play together</button><button id="bParent" class="plain gmenu">Parents</button><button id="bFull" class="plain gmenu" hidden>Full screen</button></div>
 </div>
 <div id="hearts" hidden></div>
 <div id="pal" hidden></div>
@@ -279,11 +282,11 @@ button.mine{background:var(--leaf);outline:4px solid var(--ink)}
 <div id="trip" hidden></div><div id="air" hidden>Air</div><div id="up" hidden></div><div id="sky" role="status" hidden></div><div id="ring" hidden></div>
 <div id="arrow" hidden aria-hidden="true"><svg viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges"><path d="M5 0h6v7h4v2h-2v2h-2v2H9v2H7v-2H5v-2H3V9H1V7h4z" fill="#241a45"/><path d="M6 1h4v7h3v1h-2v2H9v2H7v-2H5V9H3V8h3z" fill="#ff7a2f"/><path d="M6 1h1v7H6z" fill="#ffd23f"/></svg></div>
 <div id="coach" hidden><img id="pip" alt=""><p id="say" role="status"></p><button id="skip" class="plain">Skip</button></div>
-<div id="title"><h1>Blockwild</h1><div><button id="play" class="go" disabled>Loading</button><button id="team0" hidden>Play together</button><button id="full" class="plain" hidden>Full screen</button><button id="how" class="plain" hidden>Show me how</button><p id="off" hidden>Saved on this device. You can play without internet.</p></div></div>
+<div id="title"><h1>Blockwild</h1><div><button id="play" class="go" disabled>Loading</button><button id="team0" hidden>Play together</button><button id="full" class="plain" hidden>Full screen</button><button id="how" class="plain" hidden>Show me how</button><button id="grown" class="plain">For parents</button><p id="off" hidden>Saved on this device. You can play without internet.</p></div></div>
 <script src="lib/three.min.js"></script>
 <script src="lib/peerjs.min.js"></script>
 <script src="words.js?v=25bfb4fa"></script>
-<script src="game.js?v=0e114d9b"></script>
+<script src="game.js?v=f1d1a3b8"></script>
 <script>
 /* saves the game on this device (sw.js), says when that is done, and moves to a new version only from the title screen */
 if ('serviceWorker' in navigator && isSecureContext) { const S = navigator.serviceWorker; let had = !!S.controller, reg; const ready = () => { const o = document.getElementById('off'); if (o) o.hidden = false; };
