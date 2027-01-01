@@ -4,6 +4,10 @@ A 3D block world adventure for the browser that sneaks in spelling, reading, mat
 
 There is nothing to install or build. The files are served as they are, for example with GitHub Pages (Settings, Pages, Deploy from a branch, `main`, `/ (root)`).
 
+## Playing without internet
+
+Open the game once with internet and wait for "Saved on this device" on the title screen. After that it opens and plays with no internet, in every land. Only playing together needs a connection. When there is a new version, the game fetches it next time it is opened with internet.
+
 ## Playing together
 
 1. Everyone opens the same web address on their own device.
@@ -21,4 +25,4 @@ Up to six can play. The world belongs to the player who opened it and is saved o
 
 ## Files
 
-`game.js` is the game, `words.js` holds the words, notes, conversations and puzzle facts, and `index.html` holds the page and its styles. `lib` and `fonts` hold three.js, PeerJS, Andika and Pixelify Sans with their licences.
+`game.js` is the game, `words.js` holds the words, notes, conversations and puzzle facts, and `index.html` holds the page and its styles. `sw.js` keeps the copy for playing without internet. `lib` and `fonts` hold three.js, PeerJS, Andika and Pixelify Sans with their licences.
